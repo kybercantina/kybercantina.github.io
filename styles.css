@@ -198,21 +198,26 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.15; letter-spacing: .0
 /* Leadership */
 .crew-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; align-items: start; }
 .crew { display: flex; gap: 1.5rem; align-items: flex-start; }
-.hex {
-  flex: none; width: 130px; height: 146px;
-  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+/* Photo frame in the shape of a Sabacc card (outline is #sabacc-card in index.html) */
+.scard {
+  flex: none; width: 118px; height: 180px;
+  clip-path: url(#sabacc-card);
   background: var(--gold); display: grid; place-items: center;
 }
-.hex span, .hex img {
-  width: calc(100% - 8px); height: calc(100% - 8px);
-  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
-}
-.hex span {
+.scard .face {
+  width: calc(100% - 9px); height: calc(100% - 7px); position: relative;
+  clip-path: url(#sabacc-card);
   background: radial-gradient(circle, #1d2232, #0b0d14);
   display: grid; place-items: center;
   font-family: var(--head); font-weight: 700; font-size: 2rem; color: var(--lime);
 }
-.hex img { object-fit: cover; object-position: center 30%; }
+.scard img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+/* Placeholder cards get bands like the back of a Sabacc card */
+.scard .band { position: absolute; left: 26%; right: 26%; height: 9px; border-radius: 2px; background: var(--cyan); opacity: .85; }
+.scard .band.t { top: 12px; }
+.scard .band.t2 { top: 25px; left: 22%; right: 22%; }
+.scard .band.b { bottom: 12px; }
+.scard .band.b2 { bottom: 25px; left: 22%; right: 22%; }
 .crew-info { min-width: 0; padding-top: .35rem; }
 .crew h3 { font-size: 1.35rem; }
 .crew-alias { color: var(--cyan); font-family: var(--head); font-weight: 500; font-size: .95rem; }
