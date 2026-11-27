@@ -16,6 +16,8 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 // ---------- Calendar ----------
 const TYPE_LABEL = { home: 'Home game', store: 'Game store', con: 'Convention' };
+// Event text comes from Google Calendar, so escape it before putting it in the page.
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const parseDate = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
 const sameDay = (a, b) => a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate();
 
@@ -94,9 +96,9 @@ function renderList() {
         <span class="d">${e.d.getDate()}</span>
       </div>
       <div class="event-info">
-        <h4>${e.title}${e.sample ? ' <em class="tag">Sample</em>' : ''}</h4>
-        <p>${e.d.toLocaleDateString('en-US', { weekday: 'long' })} · ${e.time}</p>
-        <p>${e.location} <span class="type">${TYPE_LABEL[e.type] || ''}</span></p>
+        <h4>${esc(e.title)}${e.sample ? ' <em class="tag">Sample</em>' : ''}</h4>
+        <p>${e.d.toLocaleDateString('en-US', { weekday: 'long' })} · ${esc(e.time)}</p>
+        <p>${esc(e.location)} <span class="type">${TYPE_LABEL[e.type] || ''}</span></p>
       </div>`;
     list.appendChild(li);
   });
