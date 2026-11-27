@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coruscant Shift Sabacc Rules · Kyber Cantina</title>
+  <meta name="description" content="How to play Coruscant Shift Sabacc: cards and dice, setup, the Sabacc Shift, winning hands and the Halcyon tournament rules.">
+  <link rel="icon" href="../assets/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="../" class="nav-brand">
+      <img src="../assets/logo.webp" alt="" width="40" height="33">
+      <span>Kyber Cantina</span>
+    </a>
+    <div class="nav-actions">
+      <a href="../#games" class="nav-games">All games</a>
+      <a href="https://discord.gg/famFq7KVR5" class="btn btn-small" target="_blank" rel="noopener">Join Discord</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="rules-hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <a href="../#games" class="crumb">← Back to games</a>
+      <p class="eyebrow">Sabacc rules</p>
+      <h1>Coruscant <span>Shift</span></h1>
+      <p class="lede">Score as close as possible to the number rolled on the gold die. The silver die names the suit that breaks ties.</p>
+      <ul class="rules-facts">
+        <li><strong>3</strong> suits</li>
+        <li><strong>5</strong> card hands</li>
+        <li><strong>2</strong> dice: gold &amp; silver</li>
+        <li>Goal: <strong>hit the target</strong></li>
+      </ul>
+      <a href="coruscant-shift.pdf" class="btn btn-ghost btn-download" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+        Download PDF
+      </a>
+    </section>
+
+    <article class="rules">
+      <section>
+        <h2>Object</h2>
+        <p>Score as close as possible to the number rolled on the <strong>numbered (gold) die</strong>.</p>
+      </section>
+
+      <section>
+        <h2>Cards &amp; dice</h2>
+        <ul>
+          <li>There are <strong>3 suits</strong>: circles, triangles and squares.</li>
+          <li>Each suit has <strong>20 cards</strong>, split between green and red, plus there are <strong>2 zero cards</strong>.</li>
+          <li><strong>Green cards are positive:</strong> +1 through +10.</li>
+          <li><strong>Red cards are negative:</strong> −1 through −10.</li>
+          <li>The 2 zero cards (sylops) <strong>count as every suit</strong>.</li>
+          <li>There are 2 dice, gold and silver:
+            <ul>
+              <li><strong>Gold die</strong> shows the number: 0, 0, 5, −5, 10, −10</li>
+              <li><strong>Silver die</strong> shows the suit: square, circle or triangle</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Setup</h2>
+        <p>Choose a dealer. They deal the first round, the player to their left deals the next, and so on. The dealer also plays.</p>
+        <ol class="steps">
+          <li><strong>Deal</strong>The dealer shuffles and deals 5 cards face down to each player, starting with the player on their left. Look at your cards, but don't show them to anyone.</li>
+          <li><strong>Draw Pile</strong>The dealer places the rest of the deck face down in the middle of the table. This is the Draw Pile.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Gameplay</h2>
+        <ol class="steps">
+          <li><strong>Roll &amp; select</strong>The dealer rolls the dice, which tell everyone the most powerful number and suit for this hand.
+            <ul>
+              <li><strong>Calculate your hand.</strong> Choose cards from your hand that add up closest to the number on the gold die and place them face down. These cards are your <em>Selection</em>.</li>
+              <li>Make sure you know which cards are positive and which are negative. Every deck is different, and colors may vary.</li>
+              <li>If there are several ways to get close to the number, play as many cards as you can in the suit shown on the silver die.</li>
+            </ul>
+          </li>
+          <li><strong>Stay or fold</strong>On your turn, keep playing or fold. Players who fold now lose all their cards.</li>
+          <li><strong>Sabacc Shift</strong>
+            <ul>
+              <li>Every card still in your hand that isn't part of your Selection goes through the Shift.</li>
+              <li>Discard those unselected cards and note how many you discarded.</li>
+              <li>Draw that many new cards from the Draw Pile.</li>
+              <li>On your turn, keep playing or fold. Players who fold now lose all their cards.</li>
+            </ul>
+          </li>
+          <li><strong>Improve</strong>
+            <ul>
+              <li>Using only the cards in your new hand, you may add more cards to your Selection, face down.</li>
+              <li>You can only <strong>add</strong> to your Selection. You can't remove cards from it.</li>
+              <li>You may choose to add nothing.</li>
+              <li>Discard any cards that aren't part of your Selection.</li>
+            </ul>
+          </li>
+          <li><strong>Reveal</strong>Once everyone has had a chance to improve, every player who hasn't folded reveals their Selection.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Winning hand</h2>
+        <ol class="steps">
+          <li><strong>Closest to the target</strong>The Selection that totals closest to the number on the gold die wins.</li>
+          <li><strong>Most target-suit cards</strong>If there's a tie, the player with the most cards in the silver die's suit wins. Remember, a sylop counts as every suit.</li>
+          <li><strong>Draw for it</strong>If there's still a tie, the other players (who didn't win the round) draw a card from the Draw Pile for each tied player. The highest card wins. You may also roll a chance cube.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Reset for the next turn</h2>
+        <ul>
+          <li>Return all cards to the deck and shuffle.</li>
+          <li>Deal each player a fresh hand of 5 cards.</li>
+          <li>The player to the dealer's left becomes the new dealer and dice roller.</li>
+        </ul>
+        <div class="callout">Play enough rounds that <strong>every player deals once.</strong></div>
+      </section>
+
+      <section>
+        <h2>Halcyon tournament rules</h2>
+        <p><strong>Goal:</strong> the hand closest to the target number (gold die) wins. Ties go to the player with the most cards of the target suit (silver die). Black zero cards are wild and count as any suit. The game ends after every player has dealt once.</p>
+        <ol class="steps">
+          <li><strong>Deal</strong>Each player starts with 10 chips. Deal 5 cards each, and everyone bets 1 chip. The player to the dealer's left rolls the dice to show the target number and target shape.</li>
+          <li><strong>Select</strong>Keep the cards that add up closest to the target number. Discard the rest.</li>
+          <li><strong>Bet or fold</strong></li>
+          <li><strong>New deal</strong>New cards replace your discards.</li>
+          <li><strong>Improve</strong>Keep the cards that add up closest to the target number. Discard the rest.</li>
+          <li><strong>Bet or fold</strong></li>
+          <li><strong>Reveal</strong>The hand closest to the target number wins the pot.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Halcyon holo table phases</h2>
+        <ul class="chips">
+          <li>Join / Deal</li><li>Select</li><li>Place bet</li><li>Sabacc Shift</li><li>Select</li><li>Place bet</li><li>Reveal hand</li>
+        </ul>
+      </section>
+
+      <div class="more-rules">
+        <h2>More rules</h2>
+        <ul class="chips">
+          <li><a href="corellian-spike.html">Corellian Spike</a></li>
+          <li><a href="kessel.html">Kessel</a></li>
+          <li><a href="hintaro.html">Hintaro</a></li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Kyber Cantina · Cypress, TX · Official affiliate of Sabacc for Charity</p>
+    <p class="fine">A fan-run community. Not affiliated with or endorsed by Lucasfilm Ltd. or The Walt Disney Company.</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
