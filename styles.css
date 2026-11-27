@@ -169,21 +169,31 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.15; letter-spacing: .0
 .chips-alt li { border-color: var(--green); color: var(--green); background: #72bf4412; }
 
 /* Leadership */
-.crew-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
-.crew { text-align: center; }
+.crew-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; align-items: start; }
+.crew { display: flex; gap: 1.5rem; align-items: flex-start; }
 .hex {
-  width: 110px; height: 124px; margin: 0 auto 1rem;
+  flex: none; width: 130px; height: 146px;
   clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
   background: var(--gold); display: grid; place-items: center;
 }
-.hex span {
+.hex span, .hex img {
   width: calc(100% - 8px); height: calc(100% - 8px);
-  clip-path: inherit; background: radial-gradient(circle, #1d2232, #0b0d14);
-  display: grid; place-items: center;
-  font-family: var(--head); font-weight: 700; font-size: 1.8rem; color: var(--lime);
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
 }
-.crew h3 { font-size: 1.2rem; }
-.crew p { color: var(--muted); font-size: .95rem; }
+.hex span {
+  background: radial-gradient(circle, #1d2232, #0b0d14);
+  display: grid; place-items: center;
+  font-family: var(--head); font-weight: 700; font-size: 2rem; color: var(--lime);
+}
+.hex img { object-fit: cover; object-position: center 30%; }
+.crew-info { min-width: 0; padding-top: .35rem; }
+.crew h3 { font-size: 1.35rem; }
+.crew-alias { color: var(--cyan); font-family: var(--head); font-weight: 500; font-size: .95rem; }
+.crew-role {
+  color: var(--gold); font-family: var(--head); font-weight: 600; font-size: .8rem;
+  text-transform: uppercase; letter-spacing: .12em; margin-top: .2rem;
+}
+.crew-bio { color: var(--muted); font-size: .95rem; margin-top: .75rem; }
 
 /* Schedule */
 .schedule { display: grid; grid-template-columns: 1.15fr 1fr; gap: 2rem; align-items: start; }
@@ -284,14 +294,14 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.15; letter-spacing: .0
   .nav-links a:not(.btn) { padding: .8rem 0; width: 100%; border-bottom: 1px solid var(--line); }
   .nav-links .btn { margin-top: 1rem; }
   .about-grid, .games-grid, .schedule, .contact-grid { grid-template-columns: 1fr; }
-  .crew-grid { grid-template-columns: repeat(2, 1fr); }
+  .crew-grid { grid-template-columns: 1fr; }
 }
 .schedule > *, .about-grid > *, .games-grid > *, .contact-grid > * { min-width: 0; }
 @media (max-width: 480px) {
   .card { padding: 1.1rem; }
   .cal-grid { gap: 2px; }
   .cal-day { font-size: .85rem; border-radius: 8px; }
-  .crew-grid { grid-template-columns: 1fr; }
+  .crew { flex-direction: column; align-items: center; text-align: center; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
