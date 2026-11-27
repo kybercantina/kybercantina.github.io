@@ -122,7 +122,17 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.15; letter-spacing: .0
 }
 
 /* About */
-.about-grid { max-width: 46rem; }
+.about-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 3rem; align-items: start; }
+.venues h3 { font-size: 1.3rem; margin-bottom: 1rem; }
+.venues ul { list-style: none; display: grid; gap: .9rem; margin-bottom: 1.5rem; }
+.venues li { padding-left: 1rem; border-left: 3px solid var(--cyan); line-height: 1.4; }
+.venues li.type-store { border-left-color: var(--green); }
+.venues li.type-con { border-left-color: var(--gold); }
+.venues strong { display: block; font-family: var(--head); font-weight: 600; font-size: 1.05rem; }
+.venues span, .venues .addr { display: block; color: var(--muted); font-size: .9rem; }
+.venues .addr { text-decoration: none; }
+.venues .addr::after { content: ' ↗'; color: var(--cyan); }
+.venues .addr:hover { color: var(--cyan); text-decoration: underline; }
 .about-text p { font-size: 1.1rem; margin-bottom: 1.1rem; }
 .about-text strong { color: var(--lime); font-weight: 600; }
 
@@ -159,6 +169,22 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.15; letter-spacing: .0
   border: 1px solid var(--cyan); color: var(--cyan); background: #33c3ee12;
 }
 .chips-alt li { border-color: var(--green); color: var(--green); background: #72bf4412; }
+
+/* Charity */
+.charity-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 1.5rem; align-items: stretch; }
+.charity-grid > * { min-width: 0; }
+.charity-main { border-color: #f4a81d55; box-shadow: 0 0 0 1px #f4a81d22, 0 20px 60px -30px #f4a81d66; }
+.charity-main h3, .charity-how h3 { font-size: 1.5rem; margin-bottom: .75rem; }
+.charity-main h3 { color: var(--gold); }
+.charity-main p { color: var(--muted); margin-bottom: 1rem; }
+.charity-main strong { color: var(--text); font-weight: 600; }
+.btn-donate { margin-top: .5rem; }
+.charity-how ul { list-style: none; display: grid; gap: 1.25rem; }
+.charity-how li { padding-left: 1rem; border-left: 3px solid var(--green); }
+.charity-how li.tourney { border-left-color: var(--gold); }
+.charity-how li.cosplay { border-left-color: var(--cyan); }
+.charity-how strong { display: block; font-family: var(--head); font-weight: 600; font-size: 1.1rem; }
+.charity-how span { color: var(--muted); font-size: .95rem; }
 
 /* Leadership */
 .crew-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; align-items: start; }
@@ -231,6 +257,7 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.15; letter-spacing: .0
 .tag { font-style: normal; font-size: .7rem; padding: .15em .5em; border-radius: 6px; background: var(--lime); color: #06070c; vertical-align: middle; }
 .empty { color: var(--muted); }
 .note { margin-top: 1.25rem; color: var(--muted); font-size: .9rem; }
+.note + .note { margin-top: .5rem; }
 
 /* Hero "follow" row */
 .follow { margin-top: 2.25rem; display: flex; flex-direction: column; align-items: center; gap: .75rem; }
@@ -285,7 +312,7 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.15; letter-spacing: .0
   .nav-links.open { display: flex; }
   .nav-links a:not(.btn) { padding: .8rem 0; width: 100%; border-bottom: 1px solid var(--line); }
   .nav-links .btn { margin-top: 1rem; }
-  .about-grid, .games-grid, .schedule, .contact-grid { grid-template-columns: 1fr; }
+  .about-grid, .games-grid, .schedule, .contact-grid, .charity-grid { grid-template-columns: 1fr; }
   .crew-grid { grid-template-columns: 1fr; }
 }
 .schedule > *, .about-grid > *, .games-grid > *, .contact-grid > * { min-width: 0; }
