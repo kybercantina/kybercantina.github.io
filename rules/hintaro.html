@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hintaro Rules · Kyber Cantina</title>
+  <meta name="description" content="How to play Hintaro, the dice game: the silver and gold dice, winning rolls and the six steps of a round.">
+  <link rel="icon" href="../assets/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="../" class="nav-brand">
+      <img src="../assets/logo.webp" alt="" width="40" height="33">
+      <span>Kyber Cantina</span>
+    </a>
+    <div class="nav-actions">
+      <a href="../#games" class="nav-games">All games</a>
+      <a href="https://discord.gg/famFq7KVR5" class="btn btn-small" target="_blank" rel="noopener">Join Discord</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="rules-hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <a href="../#games" class="crumb">← Back to games</a>
+      <p class="eyebrow">Dice game rules</p>
+      <h1><span>Hintaro</span></h1>
+      <p class="lede">Roll for matching pairs on the silver dice. The highest-ranked roll wins the round and the whole pot, unless the gold hintaro die cancels it first.</p>
+      <ul class="rules-facts">
+        <li><strong>2</strong> silver dice each</li>
+        <li><strong>1</strong> gold hintaro die</li>
+        <li><strong>6</strong> steps per round</li>
+      </ul>
+      <a href="hintaro.pdf" class="btn btn-ghost btn-download" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+        Download PDF
+      </a>
+    </section>
+
+    <article class="rules">
+      <section>
+        <h2>The dice</h2>
+        <div class="mini-grid">
+          <div class="mini"><strong>Silver dice (a matched pair)</strong>Faces show <span class="sym sym-tukar">Tukar</span> and <span class="sym sym-kulro">Kulro</span>.</div>
+          <div class="mini"><strong>Gold hintaro die</strong>Faces show <span class="sym sym-hin">Hin</span> and <span class="sym sym-taro">Taro</span>.</div>
+        </div>
+        <p>The hintaro die can change every player's result:</p>
+        <ul>
+          <li><span class="sym sym-hin">Hin</span> removes a <span class="sym sym-tukar">Tukar</span></li>
+          <li><span class="sym sym-taro">Taro</span> removes a <span class="sym sym-kulro">Kulro</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Goal</h2>
+        <p>Get pairs of matching symbols on your two silver dice. The <strong>highest-ranked roll wins the round and the entire betting pot.</strong></p>
+        <h3>Winning rolls</h3>
+        <ol class="hands">
+          <li class="top"><span class="h-name">Tukar to Kulro</span><span class="sym-row"><span class="sym sym-tukar">Tukar</span><span class="sym sym-tukar">Tukar</span><span class="sym sym-kulro">Kulro</span><span class="sym sym-kulro">Kulro</span></span></li>
+          <li><span class="h-name">Quad Kulro</span><span class="sym-row"><span class="sym sym-kulro">Kulro</span><span class="sym sym-kulro">Kulro</span><span class="sym sym-kulro">Kulro</span><span class="sym sym-kulro">Kulro</span></span></li>
+          <li><span class="h-name">Tukar Tukar</span><span class="sym-row"><span class="sym sym-tukar">Tukar</span><span class="sym sym-tukar">Tukar</span></span></li>
+          <li><span class="h-name">Kulro Kulro</span><span class="sym-row"><span class="sym sym-kulro">Kulro</span><span class="sym sym-kulro">Kulro</span></span></li>
+        </ol>
+        <p>Any roll not shown here can't win.</p>
+      </section>
+
+      <section>
+        <h2>How to play</h2>
+        <ol class="steps">
+          <li><strong>Select the hintaron</strong>The hintaron is like the dealer in a card game, and the role passes to the left each round. The hintaron collects antes and wagers, makes sure each player gets the chance to reroll one die, and throws the hintaro.</li>
+          <li><strong>Ante in</strong>Each player pays the ante into the pot. Agree on the amount before the game starts.</li>
+          <li><strong>Roll dice</strong>Each player rolls their 2 silver dice.</li>
+          <li><strong>Place wagers</strong>Starting at the hintaron's right, each player may wager more (raise) or check (bet nothing). The next player to the right must meet the new bet (call) or drop out. After the hintaron decides to call, raise or drop out, every other player calls or drops out.</li>
+          <li><strong>Throw again</strong>Starting at the hintaron's left, each player may reroll one die.</li>
+          <li><strong>Throw the hintaro and find the winner</strong>Once everyone has had a chance to reroll, the hintaron rolls the gold hintaro die and cancels the matching symbol where it applies. Then compare every remaining set to the winning rolls above.
+            <ul>
+              <li>The best roll takes the pot.</li>
+              <li>If there's a tie, the pot is split.</li>
+              <li>If no one wins, the pot stays for the next round.</li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+
+      <p class="source">Hintaro rules from <a href="https://hyperspaceprops.com" target="_blank" rel="noopener">Hyperspace Props</a>.</p>
+
+      <div class="more-rules">
+        <h2>More rules</h2>
+        <ul class="chips">
+          <li><a href="corellian-spike.html">Corellian Spike</a></li>
+          <li><a href="coruscant-shift.html">Coruscant Shift</a></li>
+          <li><a href="kessel.html">Kessel</a></li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Kyber Cantina · Cypress, TX · Official affiliate of Sabacc for Charity</p>
+    <p class="fine">A fan-run community. Not affiliated with or endorsed by Lucasfilm Ltd. or The Walt Disney Company.</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

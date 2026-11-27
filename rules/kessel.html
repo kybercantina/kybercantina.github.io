@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kessel Sabacc Rules · Kyber Cantina</title>
+  <meta name="description" content="How to play Kessel Sabacc: Sand and Blood decks, Impostors and Sylops, all 16 shift tokens, turns, the reveal and chip penalties.">
+  <link rel="icon" href="../assets/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="../" class="nav-brand">
+      <img src="../assets/logo.webp" alt="" width="40" height="33">
+      <span>Kyber Cantina</span>
+    </a>
+    <div class="nav-actions">
+      <a href="../#games" class="nav-games">All games</a>
+      <a href="https://discord.gg/famFq7KVR5" class="btn btn-small" target="_blank" rel="noopener">Join Discord</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="rules-hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <a href="../#games" class="crumb">← Back to games</a>
+      <p class="eyebrow">Sabacc rules</p>
+      <h1>Kessel <span>Sabacc</span></h1>
+      <p class="lede">The variant featured in <em>Star Wars Outlaws</em>, popular across the galaxy. Two to four players try to keep their chip stacks afloat despite the Imperial Tax.</p>
+      <ul class="rules-facts">
+        <li><strong>2–4</strong> players</li>
+        <li><strong>44</strong> cards in 2 decks</li>
+        <li><strong>16</strong> shift tokens</li>
+        <li>Goal: <strong>last one with chips</strong></li>
+      </ul>
+      <a href="kessel.pdf" class="btn btn-ghost btn-download" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+        Download PDF
+      </a>
+    </section>
+
+    <article class="rules">
+      <section>
+        <h2>Goal</h2>
+        <p>Invest chips to improve your hand and get a <strong>Sabacc hand</strong>: a pair of cards, one from each deck. To win a round, have the best hand at the end of <strong>3 turns</strong>.</p>
+        <p>The closer the card values are to zero, the stronger the sabacc hand. Improve your hand by <strong>Drawing</strong>, or <strong>Stand</strong> if you're happy with what you have.</p>
+        <div class="callout">The last player with chips left <strong>wins the game and the credits in the pot.</strong></div>
+      </section>
+
+      <section>
+        <h2>Pieces</h2>
+        <h3>Number cards</h3>
+        <p>Hands are made of 2 cards, one from each family, <strong>Sand</strong> and <strong>Blood</strong>. Most cards are numbered 1 to 6. A card's value is shown in its header and its central symbol.</p>
+        <h3>Specialty cards</h3>
+        <div class="mini-grid">
+          <div class="mini"><strong>Impostor</strong>Takes the value of a dice roll during the reveal.</div>
+          <div class="mini"><strong>Sylop</strong>Matches the value of the other card in your hand during the reveal. A Sylop with any other card is a <em>Sylop Sabacc</em>. A pair of Sylops is <em>Pure Sabacc</em>, the best hand in the game.</div>
+        </div>
+        <p>There are 3 cards of each value per family, plus 2 Sylops, for a total of <strong>44 cards</strong>.</p>
+        <h3>Chips</h3>
+        <p>Each player gets chips, usually 4 to 8, which they spend to draw cards. You lose the round when you run out of chips.</p>
+      </section>
+
+      <section>
+        <h2>Shift tokens</h2>
+        <p>Shift tokens are effect tokens that can only be played <strong>before</strong> you Draw or Stand. There are 16 of them. Hyperspace Props has a <a href="https://hyperspaceprops.com/what-do-all-of-the-shift-tokens-do-in-kessel-sabacc-star-wars-outlaws/" target="_blank" rel="noopener">printable shift token guide</a>.</p>
+        <div class="mini-grid">
+          <div class="mini"><strong>Free Draw</strong>Skip the draw fee this turn. Draw a card without paying a chip.</div>
+          <div class="mini"><strong>Refund</strong>Take back 2 chips you've put in play. Only usable if you've already paid at least 1 chip this round.</div>
+          <div class="mini"><strong>Extra Refund</strong>Take back 3 chips you've put in play.</div>
+          <div class="mini"><strong>General Tariff</strong>Every other player is taxed 1 chip, as if buying a card.</div>
+          <div class="mini"><strong>Target Tariff</strong>A player you choose is taxed 2 chips.</div>
+          <div class="mini"><strong>Embargo</strong>The next player must Stand, spoiling their plans for the turn.</div>
+          <div class="mini"><strong>Markdown</strong>Sylops are worth 0 until the next reveal, so a Sylop only makes Sabacc with another Sylop.</div>
+          <div class="mini"><strong>Immunity</strong>Shift token effects can't target you until the next reveal.</div>
+          <div class="mini"><strong>General Audit</strong>Every other player who is Standing this turn is taxed 2 chips.</div>
+          <div class="mini"><strong>Target Audit</strong>Choose a player who is Standing. They're taxed 3 chips.</div>
+          <div class="mini"><strong>Major Fraud</strong>Impostors are worth 6 until the next reveal.</div>
+          <div class="mini"><strong>Embezzlement</strong>Take 1 chip from each player's pot into yours.</div>
+          <div class="mini"><strong>Cook the Books</strong>Sabacc ranks are flipped until the next reveal, so 6/6 Sabacc is the best.</div>
+          <div class="mini"><strong>Exhaustion</strong>Choose a player. They discard their hand and draw a new one.</div>
+          <div class="mini"><strong>Direct Transaction</strong>Choose a player and trade hands with them.</div>
+          <div class="mini"><strong>Prime Sabacc</strong>Roll two dice and pick one value as the new best sabacc.</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Setup</h2>
+        <ol class="steps">
+          <li><strong>Buy in</strong>Every player pays the agreed buy-in, usually 50 to 200 credits depending on the table. The credits go in the pot.</li>
+          <li><strong>Shift tokens</strong>Players place their shift tokens face down on the table.</li>
+          <li><strong>Deal</strong>The dealer deals each player 2 cards, one from each deck, then places both decks in the middle and turns over the top card of each to start two discard piles.</li>
+          <li><strong>Chips</strong>The dealer gives each player 4 to 8 chips based on the buy-in (50 credits = 4 chips, 200 credits = 8 chips), or players can agree on a chip count.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Gameplay</h2>
+        <p>The game is played in rounds of <strong>3 turns</strong> each, and ends when only one player has chips left. On your turn, you may play a shift token, then <strong>Draw</strong> or <strong>Stand</strong>.</p>
+        <h3>Play a shift token</h3>
+        <p>Choose one of your shift tokens and play it.</p>
+        <h3>Draw a card</h3>
+        <p>Draw from either face-down deck or either face-up discard pile. Then discard either the card you drew or the card in your hand from the matching deck. You must always end your turn with one card from each deck. <strong>Drawing costs 1 chip.</strong></p>
+        <h3>Turns</h3>
+        <p>Each round has 3 turns before you reveal your hand. Each turn, you may play a shift token (if you have any left), then Draw or Stand.</p>
+      </section>
+
+      <section>
+        <h2>Reveal</h2>
+        <p>Players reveal their hands clockwise, starting with the dealer, until everyone has revealed.</p>
+        <h3>Dice selection</h3>
+        <p>If your hand has one or more Impostors, roll the Sabacc Dice and choose one of the values to replace the Impostor and complete your hand. Do this for each Impostor in your hand.</p>
+        <p>The round winner takes back the chips they invested <strong>this round</strong>.</p>
+        <h3>Ties</h3>
+        <p>Any hand can tie, for example two players who each have 1/1. Tied players both get their chips back, and chip penalties still apply to everyone else.</p>
+        <h3>Chip penalties</h3>
+        <ul>
+          <li><strong>No Sabacc hand:</strong> you're taxed chips equal to the difference between your two cards.</li>
+          <li><strong>Losing Sabacc hand:</strong> you're taxed 1 chip.</li>
+          <li>All taxed chips are lost.</li>
+        </ul>
+      </section>
+
+      <div class="more-rules">
+        <h2>More rules</h2>
+        <ul class="chips">
+          <li><a href="corellian-spike.html">Corellian Spike</a></li>
+          <li><a href="coruscant-shift.html">Coruscant Shift</a></li>
+          <li><a href="hintaro.html">Hintaro</a></li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Kyber Cantina · Cypress, TX · Official affiliate of Sabacc for Charity</p>
+    <p class="fine">A fan-run community. Not affiliated with or endorsed by Lucasfilm Ltd. or The Walt Disney Company.</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
