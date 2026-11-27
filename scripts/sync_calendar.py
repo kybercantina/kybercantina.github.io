@@ -51,6 +51,16 @@ def load_calendar(source):
         return f.read()
 
 
+def to_local(value):
+    if value.tzinfo is None:
+        value = value.replace(tzinfo=TZ)
+    return value.astimezone(TZ)
+
+
+def clock(value):
+    return value.strftime("%I:%M %p").lstrip("0")
+
+
 def first_part(text):
     return text.split(",")[0].strip() if text else ""
 
@@ -100,13 +110,27 @@ def main():
             continue
 
         begin = ev.decoded("DTSTART")
+        finish = ev.decoded("DTEND") if "DTEND" in ev else None
+        if finish is None and "DURATION" in ev:
+            finish = begin + ev.decoded("DURATION")
+
         if isinstance(begin, dt.datetime):
-            if begin.tzinfo is None:
-                begin = begin.replace(tzinfo=TZ)
-            begin = begin.astimezone(TZ)
-            date, time, sort = begin.date(), begin.strftime("%I:%M %p").lstrip("0"), begin.strftime("%H:%M")
+            begin = to_local(begin)
+            date, sort = begin.date(), begin.strftime("%H:%M")
+            time = clock(begin)
+            if isinstance(finish, dt.datetime):
+                finish = to_local(finish)
+                if finish > begin:
+                    time += f" – {clock(finish)}"
+                    if finish.date() > date + dt.timedelta(days=1):
+                        time += f" {finish.strftime('%a, %b')} {finish.day}"
         else:
             date, time, sort = begin, "All day", "00:00"
+            # All-day end dates are exclusive in iCal: a Fri-Sun event ends on Monday.
+            if isinstance(finish, dt.date) and not isinstance(finish, dt.datetime):
+                last = finish - dt.timedelta(days=1)
+                if last > date:
+                    time = f"All day, through {last.strftime('%a, %b')} {last.day}"
 
         title = str(ev.get("SUMMARY", "")).strip() or "Game night"
         kind, place = classify(title, str(ev.get("LOCATION", "")).strip(), str(ev.get("DESCRIPTION", "")))
