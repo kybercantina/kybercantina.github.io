@@ -24,5 +24,19 @@ const EVENTS = [
     "title": "Fake Convention (Test)",
     "location": "George R. Brown Convention Center",
     "type": "con"
+  },
+  {
+    "date": "2027-05-28",
+    "time": "All day, through Sun, May 30",
+    "title": "Comicpalooza",
+    "location": "George R. Brown Convention Center",
+    "type": "con"
+  },
+  {
+    "date": "2027-07-09",
+    "time": "All day, through Sun, Jul 11",
+    "title": "Rebel Scum Con",
+    "location": "Irving Convention Center at Las Colinas",
+    "type": "con"
   }
 ];
