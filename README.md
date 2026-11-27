@@ -1,6 +1,6 @@
-# Kyber Cantina website
+﻿# Kyber Cantina website
 
-The website for Kyber Cantina, a Sabacc cantina in Cypress, TX. It's hosted on GitHub Pages at https://kybercantina.github.io
+The website for Kyber Cantina, a Sabacc cantina in Cypress, TX. It's hosted on GitHub Pages at https://kybercantina.com
 
 - `index.html`: the page content
 - `styles.css`: colors and layout
