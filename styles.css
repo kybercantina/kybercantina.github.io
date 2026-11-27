@@ -122,17 +122,9 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.15; letter-spacing: .0
 }
 
 /* About */
-.about-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 3rem; align-items: start; }
+.about-grid { max-width: 46rem; }
 .about-text p { font-size: 1.1rem; margin-bottom: 1.1rem; }
 .about-text strong { color: var(--lime); font-weight: 600; }
-.stat-list { list-style: none; display: grid; gap: 1rem; }
-.stat-list li {
-  display: flex; align-items: baseline; gap: 1rem;
-  padding: 1rem 1.25rem; border-left: 3px solid var(--gold);
-  background: var(--panel); border-radius: 0 var(--radius) var(--radius) 0;
-}
-.stat-num { font-family: var(--head); font-weight: 700; font-size: 2rem; color: var(--cyan); min-width: 4.5rem; }
-.stat-label { color: var(--muted); }
 
 /* Timeline */
 .timeline { list-style: none; position: relative; padding-left: 2rem; }
