@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kyber Cantina · Sabacc in Cypress, TX</title>
+  <meta name="description" content="Kyber Cantina is a Sabacc cantina in Cypress, Texas, and an official affiliate of Sabacc for Charity. Come play Sabacc, Pazaak, Dejarik and more.">
+  <link rel="icon" href="assets/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <!-- Social icons, defined once and reused with <use href="#i-..."> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-discord" viewBox="0 0 24 24"><path fill="currentColor" d="M19.3 5.3A17 17 0 0 0 15 4l-.5 1a15.6 15.6 0 0 0-5 0L9 4a17 17 0 0 0-4.3 1.3C2 9.3 1.3 13.2 1.6 17a17 17 0 0 0 5.2 2.6l1.1-1.7c-.6-.2-1.2-.5-1.7-.8l.4-.3a12.2 12.2 0 0 0 10.8 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.7a17 17 0 0 0 5.2-2.6c.4-4.4-.7-8.3-2.8-11.7ZM8.5 14.7c-1 0-1.9-.9-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1Zm7 0c-1 0-1.9-.9-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8ZM10 15V9l5.2 3L10 15Z"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></g></symbol>
+  </svg>
+
+  <header class="nav">
+    <a href="#top" class="nav-brand">
+      <img src="assets/logo.webp" alt="" width="40" height="33">
+      <span>Kyber Cantina</span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#story">Our Story</a>
+      <a href="#games">Games</a>
+      <a href="#crew">Leadership</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#contact">Contact</a>
+      <a href="https://discord.gg/famFq7KVR5" class="btn btn-small" target="_blank" rel="noopener">Join Discord</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <img class="hero-logo" src="assets/logo.webp" alt="Kyber Cantina logo: a blue kyber crystal inside an orange and gold badge" width="640" height="520">
+      <p class="eyebrow">Cypress, Texas · Est. 2023</p>
+      <h1>Pull up a chair.<br><span>The table's open.</span></h1>
+      <p class="lede">A Sabacc cantina for players of every skill level, and an official affiliate of Sabacc for Charity.</p>
+      <div class="hero-actions">
+        <a href="#schedule" class="btn">See the schedule</a>
+        <a href="https://discord.gg/famFq7KVR5" class="btn btn-ghost" target="_blank" rel="noopener">Join our Discord</a>
+      </div>
+      <div class="follow">
+        <span class="follow-label">Follow the cantina</span>
+        <div class="follow-icons">
+          <a href="https://discord.gg/famFq7KVR5" target="_blank" rel="noopener" aria-label="Discord" title="Discord"><svg><use href="#i-discord"/></svg></a>
+          <a href="https://www.instagram.com/kyber_cantina/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg><use href="#i-instagram"/></svg></a>
+          <a href="https://www.youtube.com/@KyberCantina" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg><use href="#i-youtube"/></svg></a>
+          <a href="https://www.facebook.com/groups/973148298194070" target="_blank" rel="noopener" aria-label="Facebook group" title="Facebook"><svg><use href="#i-facebook"/></svg></a>
+          <a href="mailto:kybercantinatx@gmail.com" aria-label="Email us" title="Email"><svg><use href="#i-mail"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="section-head">
+        <p class="eyebrow">About us</p>
+        <h2>Welcome to the Kyber Cantina</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>The Kyber Cantina is located in Cypress, TX. It was founded in 2023 by husband and wife Brandon and Kristina Nesmith.</p>
+          <p>The cantina meets at their home, and also branches out to local game stores such as <strong>Odin's Place</strong> and <strong>Atomic Gaming and Comics</strong>.</p>
+          <p>We are an official affiliate of <strong>Sabacc for Charity</strong>, and we travel to conventions across Texas to raise money for charity while playing Sabacc.</p>
+        </div>
+        <ul class="stat-list">
+          <li><span class="stat-num">4</span><span class="stat-label">Sabacc variants played</span></li>
+          <li><span class="stat-num">2023</span><span class="stat-label">Year founded</span></li>
+          <li><span class="stat-num">TX</span><span class="stat-label">Conventions statewide</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section id="story" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Our story</p>
+        <h2>From four players to a full cantina</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="tl-year">The spark</span>
+          <h3>One game of Sabacc</h3>
+          <p>After visiting Galaxy's Edge and learning about the game of Sabacc, Brandon was instantly hooked. Looking for more, he found the Outer Rim Sabacc League on Facebook and learned that players were starting their own local groups, called cantinas.</p>
+        </li>
+        <li>
+          <span class="tl-year">2023</span>
+          <h3>The first table</h3>
+          <p>The Kyber Cantina began with just four people, using painted poker chips as credits.</p>
+        </li>
+        <li>
+          <span class="tl-year">2024</span>
+          <h3>Rebel Scum Con &amp; homemade credits</h3>
+          <p>The cantina started to grow after attending the first Rebel Scum Con. Brandon bought a 3D printer and designed and printed his own credits, and later moved on to metal credits from Hyperspace Props.</p>
+        </li>
+        <li>
+          <span class="tl-year">2025</span>
+          <h3>Joining the League team</h3>
+          <p>Brandon became the social media moderator for the Outer Rim Sabacc League.</p>
+        </li>
+        <li>
+          <span class="tl-year">Late 2026</span>
+          <h3>Sabacc for Charity affiliate</h3>
+          <p>Under the leadership of Brandon, Kristina, Koji and Tom, the cantina was invited by Sabacc for Charity to join forces, and Kyber Cantina became an official affiliate.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- GAMES -->
+    <section id="games" class="section">
+      <div class="section-head">
+        <p class="eyebrow">What we play</p>
+        <h2>Games at our tables</h2>
+      </div>
+      <div class="games-grid">
+        <article class="card card-feature">
+          <h3>Sabacc</h3>
+          <p>The heart of the cantina. We play every variant, so whether you're new or a seasoned player, there's a table for you.</p>
+          <ul class="chips">
+            <li>Spike</li><li>Shift</li><li>Traditional</li><li>Kessel</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>And more</h3>
+          <p>When we're not playing Sabacc, you'll find these on the table too:</p>
+          <ul class="chips chips-alt">
+            <li>Hintaro</li><li>Pazaak</li><li>Dejarik</li><li>Rianza</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- LEADERSHIP -->
+    <section id="crew" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Leadership</p>
+        <h2>Meet the crew</h2>
+      </div>
+      <div class="crew-grid">
+        <article class="crew">
+          <div class="hex"><span>BN</span></div>
+          <h3>Brandon Nesmith</h3>
+          <p>Cantina Founder &amp; Executive Director</p>
+        </article>
+        <article class="crew">
+          <div class="hex"><span>KN</span></div>
+          <h3>Kristina Nesmith</h3>
+          <p>Cantina Co-Founder &amp; Co-Director</p>
+        </article>
+        <article class="crew">
+          <div class="hex"><span>TC</span></div>
+          <h3>Tom Coyne</h3>
+          <p>Community &amp; Outreach Director</p>
+        </article>
+        <article class="crew">
+          <div class="hex"><span>KN</span></div>
+          <h3>Koji Nguyen</h3>
+          <p>Digital Media Director</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SCHEDULE -->
+    <section id="schedule" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Schedule</p>
+        <h2>When &amp; where we play</h2>
+      </div>
+      <div class="schedule">
+        <div class="calendar card">
+          <div class="cal-head">
+            <button class="cal-nav" data-dir="-1" aria-label="Previous month">‹</button>
+            <h3 class="cal-title"></h3>
+            <button class="cal-nav" data-dir="1" aria-label="Next month">›</button>
+          </div>
+          <div class="cal-grid" role="grid"></div>
+        </div>
+        <div class="upcoming">
+          <h3 class="upcoming-title">Upcoming games</h3>
+          <ul class="event-list"></ul>
+          <p class="note">Home games are held at a private residence. Ask in our <a href="https://discord.gg/famFq7KVR5" target="_blank" rel="noopener">Discord</a> for the address.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="section-head">
+        <p class="eyebrow">Contact us</p>
+        <h2>Come find us at the table</h2>
+        <p class="section-sub">Questions about joining a game, booking us for a convention or charity event, or anything else? Reach out.</p>
+      </div>
+      <div class="contact-grid">
+        <a class="card contact-card" href="mailto:kybercantinatx@gmail.com">
+          <svg class="contact-icon"><use href="#i-mail"/></svg>
+          <h3>Email</h3>
+          <p>Event bookings, partnerships and general questions.</p>
+          <span class="contact-link">kybercantinatx<wbr>@gmail.com</span>
+        </a>
+        <a class="card contact-card contact-discord" href="https://discord.gg/famFq7KVR5" target="_blank" rel="noopener">
+          <svg class="contact-icon"><use href="#i-discord"/></svg>
+          <h3>Discord</h3>
+          <p>The quickest way to reach us, see game announcements and meet the cantina.</p>
+          <span class="contact-link">Join the server →</span>
+        </a>
+      </div>
+      <div class="socials">
+        <a href="https://www.instagram.com/kyber_cantina/" target="_blank" rel="noopener"><svg><use href="#i-instagram"/></svg><span>Instagram</span></a>
+        <a href="https://www.youtube.com/@KyberCantina" target="_blank" rel="noopener"><svg><use href="#i-youtube"/></svg><span>YouTube</span></a>
+        <a href="https://www.facebook.com/groups/973148298194070" target="_blank" rel="noopener"><svg><use href="#i-facebook"/></svg><span>Facebook</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Kyber Cantina · Cypress, TX · Official affiliate of Sabacc for Charity</p>
+    <p class="fine">A fan-run community. Not affiliated with or endorsed by Lucasfilm Ltd. or The Walt Disney Company.</p>
+  </footer>
+
+  <script src="events.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

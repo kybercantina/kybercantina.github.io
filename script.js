@@ -1,0 +1,113 @@
+// Mobile menu
+const toggle = document.querySelector('.nav-toggle');
+const links = document.querySelector('.nav-links');
+toggle.addEventListener('click', () => {
+  const open = links.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', open);
+});
+links.addEventListener('click', e => {
+  if (e.target.tagName === 'A') {
+    links.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// ---------- Calendar ----------
+const TYPE_LABEL = { home: 'Home game', store: 'Game store', con: 'Convention' };
+const parseDate = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const sameDay = (a, b) => a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate();
+
+const events = (typeof EVENTS !== 'undefined' ? EVENTS : [])
+  .map(e => ({ ...e, d: parseDate(e.date) }))
+  .sort((a, b) => a.d - b.d);
+
+const today = new Date(); today.setHours(0, 0, 0, 0);
+let view = new Date(today.getFullYear(), today.getMonth(), 1);
+// If nothing is scheduled this month, open on the month of the next game.
+const next = events.find(e => e.d >= today);
+if (next && !events.some(e => e.d.getMonth() === view.getMonth() && e.d.getFullYear() === view.getFullYear())) {
+  view = new Date(next.d.getFullYear(), next.d.getMonth(), 1);
+}
+
+const grid = document.querySelector('.cal-grid');
+const title = document.querySelector('.cal-title');
+const list = document.querySelector('.event-list');
+const listTitle = document.querySelector('.upcoming-title');
+let selected = null;
+
+function renderCalendar() {
+  title.textContent = view.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+  grid.innerHTML = '';
+  ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].forEach(d => {
+    const el = document.createElement('div');
+    el.className = 'cal-dow';
+    el.textContent = d;
+    grid.appendChild(el);
+  });
+  const first = view.getDay();
+  const days = new Date(view.getFullYear(), view.getMonth() + 1, 0).getDate();
+  for (let i = 0; i < first; i++) grid.appendChild(document.createElement('div'));
+  for (let day = 1; day <= days; day++) {
+    const date = new Date(view.getFullYear(), view.getMonth(), day);
+    const dayEvents = events.filter(e => sameDay(e.d, date));
+    const el = document.createElement(dayEvents.length ? 'button' : 'div');
+    el.className = 'cal-day';
+    if (sameDay(date, today)) el.classList.add('today');
+    if (date < today) el.classList.add('past');
+    if (selected && sameDay(date, selected)) el.classList.add('selected');
+    el.textContent = day;
+    if (dayEvents.length) {
+      el.classList.add('has-event', 'type-' + dayEvents[0].type);
+      el.setAttribute('aria-label', `${date.toDateString()}: ${dayEvents.map(e => e.title).join(', ')}`);
+      el.addEventListener('click', () => {
+        selected = selected && sameDay(selected, date) ? null : date;
+        renderCalendar();
+        renderList();
+      });
+    }
+    grid.appendChild(el);
+  }
+}
+
+function renderList() {
+  let shown;
+  if (selected) {
+    shown = events.filter(e => sameDay(e.d, selected));
+    listTitle.textContent = selected.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+  } else {
+    shown = events.filter(e => e.d >= today).slice(0, 6);
+    listTitle.textContent = 'Upcoming games';
+  }
+  list.innerHTML = '';
+  if (!shown.length) {
+    list.innerHTML = '<li class="empty">No games posted yet. Check the Discord for the latest.</li>';
+    return;
+  }
+  shown.forEach(e => {
+    const li = document.createElement('li');
+    li.className = 'event type-' + e.type;
+    li.innerHTML = `
+      <div class="event-date">
+        <span class="m">${e.d.toLocaleDateString('en-US', { month: 'short' })}</span>
+        <span class="d">${e.d.getDate()}</span>
+      </div>
+      <div class="event-info">
+        <h4>${e.title}${e.sample ? ' <em class="tag">Sample</em>' : ''}</h4>
+        <p>${e.d.toLocaleDateString('en-US', { weekday: 'long' })} · ${e.time}</p>
+        <p>${e.location} <span class="type">${TYPE_LABEL[e.type] || ''}</span></p>
+      </div>`;
+    list.appendChild(li);
+  });
+}
+
+document.querySelectorAll('.cal-nav').forEach(btn =>
+  btn.addEventListener('click', () => {
+    view = new Date(view.getFullYear(), view.getMonth() + Number(btn.dataset.dir), 1);
+    renderCalendar();
+  })
+);
+
+renderCalendar();
+renderList();
