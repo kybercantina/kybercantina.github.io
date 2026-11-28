@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pazaak Rules · Kyber Cantina</title>
+  <meta name="description" content="How to play Pazaak: the main deck and side deck, ante, turns, standing and busting, Full Board, and winning the match.">
+  <link rel="icon" href="../assets/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="../" class="nav-brand">
+      <img src="../assets/logo.webp" alt="" width="40" height="33">
+      <span>Kyber Cantina</span>
+    </a>
+    <div class="nav-actions">
+      <a href="../#games" class="nav-games">All games</a>
+      <a href="https://discord.gg/famFq7KVR5" class="btn btn-small" target="_blank" rel="noopener">Join Discord</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="rules-hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <a href="../#games" class="crumb">← Back to games</a>
+      <p class="eyebrow">Card game rules</p>
+      <h1><span>Pazaak</span></h1>
+      <p class="lede">An ancient game of chance from the days of the Old Republic. Get as close to 20 as you can without going over, and use your side deck to save a bad draw.</p>
+      <ul class="rules-facts">
+        <li><strong>2</strong> players</li>
+        <li><strong>50</strong> card main deck</li>
+        <li><strong>10</strong> card side deck each</li>
+        <li><strong>9</strong> card board</li>
+        <li>Goal: <strong>20</strong></li>
+      </ul>
+      <a href="https://www.gamesofthegalaxy.com/pazaak" class="btn btn-ghost btn-download" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+        Full guide online
+      </a>
+    </section>
+
+    <article class="rules">
+      <section>
+        <h2>Introduction</h2>
+        <p>Pazaak is a game of chance from the Old Republic era, played in cantinas, gambling halls and spaceports across the galaxy. What sets it apart is the <strong>side deck</strong>: a handful of cards you bring yourself, which add a layer of strategy to every draw.</p>
+        <p>In early versions, a perfect 20, called <em>Pure Pazaak</em>, was the best hand. Later, an optional rule took hold: fill your whole board with nine cards without busting and you win automatically. By the rise of the Empire, that <strong>Full Board</strong> rule had become standard.</p>
+      </section>
+
+      <section>
+        <h2>Goal</h2>
+        <p>Win <strong>three sets</strong> before your opponent does. You win a set by standing closer to <strong>20</strong> than your opponent without going over.</p>
+        <div class="callout">A <strong>Full Board</strong> (nine cards without going over 20) beats everything, even a 20.</div>
+      </section>
+
+      <section>
+        <h2>The cards</h2>
+        <h3>Main deck</h3>
+        <p>One shared deck of <strong>50 green cards</strong>: five each of 1 through 10.</p>
+        <div class="value-cards pz-main">
+          <div class="vcard"><b>1</b></div><div class="vcard"><b>2</b></div><div class="vcard"><b>3</b></div><div class="vcard"><b>4</b></div><div class="vcard"><b>5</b></div>
+          <div class="vcard"><b>6</b></div><div class="vcard"><b>7</b></div><div class="vcard"><b>8</b></div><div class="vcard"><b>9</b></div><div class="vcard"><b>10</b></div>
+        </div>
+        <h3>Side deck</h3>
+        <p>Each player brings their own <strong>10-card side deck</strong>, chosen before the match, built from these card types:</p>
+        <div class="mini-grid pz-side">
+          <div class="mini pz-plus"><strong>Positive +1 to +6</strong>Blue cards that add to your total.</div>
+          <div class="mini pz-minus"><strong>Negative −1 to −6</strong>Red cards that subtract from your total.</div>
+          <div class="mini pz-switch"><strong>Switch ±1 to ±6</strong>Red and blue cards you can play as either plus or minus.</div>
+        </div>
+        <h3>Special cards</h3>
+        <p>Gold (yellow) cards with special effects:</p>
+        <div class="mini-grid pz-gold">
+          <div class="mini pz-special"><strong>Flip 2&amp;4 · Flip 3&amp;6</strong>Flips the sign of matching cards already in play: positive 2s and 4s (or 3s and 6s) become negative, and negative ones become positive.</div>
+          <div class="mini pz-special"><strong>Double</strong>Doubles the value of the last main deck card you drew.</div>
+          <div class="mini pz-special"><strong>Tiebreaker ±1</strong>Plays as +1 or −1, and can win you a set that would otherwise end in a tie.</div>
+          <div class="mini pz-special"><strong>±1/2</strong>Your choice of +1, +2, −1 or −2.</div>
+        </div>
+        <h3>Your board</h3>
+        <p>Each player has a board with <strong>nine spaces</strong> for the cards they draw and play.</p>
+      </section>
+
+      <section>
+        <h2>Ante</h2>
+        <ol class="steps">
+          <li><strong>Pick who starts</strong>Decide the starting player at random, usually with a credit toss.</li>
+          <li><strong>Shuffle</strong>Shuffle the main deck and each player's side deck.</li>
+          <li><strong>Draw your hand</strong>Each player draws <strong>4 cards</strong> from their side deck into their hand, and sets the other six aside. Those four cards last the <strong>whole match</strong>: once you play one, it's gone.</li>
+          <li><strong>Ante up</strong>The starting player sets the ante, and each player pays it into the Pazaak Pot.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Playing a set</h2>
+        <p>Players take turns. On your turn, you <strong>must</strong> draw the top card of the main deck onto your board. Then choose one:</p>
+        <div class="mini-grid">
+          <div class="mini"><strong>Play a side card</strong>Play one card from your hand onto your board.</div>
+          <div class="mini"><strong>Stand</strong>Lock in your board and total. You won't draw or play any more cards this set.</div>
+          <div class="mini"><strong>End turn</strong>Pass to your opponent and keep playing next turn.</div>
+        </div>
+        <h3>Standing</h3>
+        <p>Hitting exactly 20 stands you automatically. Once one player stands, the other can keep drawing and playing until they stand, bust or can't go any further.</p>
+        <h3>Busting</h3>
+        <p>If your total goes over 20 and you can't play a side card to bring it back to 20 or under, you <strong>bust</strong> and your opponent wins the set. The player who busts also pays a penalty into the pot, usually <strong>twice the ante</strong>.</p>
+      </section>
+
+      <section>
+        <h2>Winning a set</h2>
+        <p>A set ends when every player but one has stood or busted, or when no one can keep going. Hands rank:</p>
+        <ol class="hands">
+          <li class="top"><div><span class="h-name">Full Board</span><span class="h-desc">Nine cards on your board without going over 20. Beats everything.</span></div><span class="h-ex">9 cards</span></li>
+          <li><div><span class="h-name">Pure Pazaak</span><span class="h-desc">Exactly 20. Wins unless your opponent has a Full Board.</span></div><span class="h-ex">20</span></li>
+          <li><div><span class="h-name">Highest total</span><span class="h-desc">If no one has 20, the highest total that isn't over 20 wins.</span></div><span class="h-ex">≤ 20</span></li>
+        </ol>
+        <h3>Ties</h3>
+        <p>Usually no one wins a tied set, and a new set begins. If you're holding a <strong>Tiebreaker</strong> card, you can use it to win the set.</p>
+        <p>The winner of each set goes first in the next one.</p>
+      </section>
+
+      <section>
+        <h2>Winning the match</h2>
+        <p>The first player to win <strong>three sets</strong> wins the match and the Pazaak Pot.</p>
+      </section>
+
+      <p class="source">Rules from the <a href="https://www.gamesofthegalaxy.com/pazaak" target="_blank" rel="noopener">Games of the Galaxy Holodex</a>, as played on the Holocard Cantina app, with special card details from <a href="https://hyperspaceprops.com/how-to-play-pazaak/" target="_blank" rel="noopener">Hyperspace Props</a>. Original designers: Casey Hudson, James Ohlen, Preston Watamaniuk and others (<em>Knights of the Old Republic</em>); Chris Avellone, Kevin Saunders and others (<em>Knights of the Old Republic II</em>).</p>
+
+      <div class="more-rules">
+        <h2>More rules</h2>
+        <ul class="chips">
+          <li><a href="traditional.html">Classic</a></li>
+          <li><a href="corellian-spike.html">Corellian Spike</a></li>
+          <li><a href="coruscant-shift.html">Coruscant Shift</a></li>
+          <li><a href="kessel.html">Kessel</a></li>
+          <li><a href="hintaro.html">Hintaro</a></li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Kyber Cantina · Cypress, TX · Official affiliate of Sabacc for Charity</p>
+    <p class="fine">A fan-run community. Not affiliated with or endorsed by Lucasfilm Ltd. or The Walt Disney Company.</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
