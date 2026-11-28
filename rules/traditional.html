@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Classic (Traditional) Sabacc Rules · Kyber Cantina</title>
+  <meta name="description" content="How to play Classic Sabacc, also called Traditional: the 76-card deck, the special suit, rounds, calling the hand, winning hands and bombing out.">
+  <link rel="icon" href="../assets/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="../" class="nav-brand">
+      <img src="../assets/logo.webp" alt="" width="40" height="33">
+      <span>Kyber Cantina</span>
+    </a>
+    <div class="nav-actions">
+      <a href="../#games" class="nav-games">All games</a>
+      <a href="https://discord.gg/famFq7KVR5" class="btn btn-small" target="_blank" rel="noopener">Join Discord</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="rules-hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <a href="../#games" class="crumb">← Back to games</a>
+      <p class="eyebrow">Sabacc rules · also called Traditional</p>
+      <h1>Classic <span>Sabacc</span></h1>
+      <p class="lede">One of the oldest forms of Sabacc. Build a hand as close to 23 or −23 as you can without going over, and watch out for the Sabacc Shift.</p>
+      <ul class="rules-facts">
+        <li><strong>2–8</strong> players</li>
+        <li><strong>76</strong> card deck, <strong>4</strong> suits</li>
+        <li><strong>2</strong> Sabacc dice</li>
+        <li><strong>2</strong> pots</li>
+        <li>Goal: <strong>23 or −23</strong></li>
+      </ul>
+      <a href="traditional.pdf" class="btn btn-ghost btn-download" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+        Download PDF
+      </a>
+    </section>
+
+    <article class="rules">
+      <section>
+        <h2>Introduction</h2>
+        <p>Sabacc is the most widely recognized and played gambling game in the galaxy. Its roots go back millennia, to ancient oracle and fortune-telling cards, and the Ryn species claims to have invented it. The oldest known forms, <strong>Centran</strong> and <strong>Classic</strong>, have spawned more than 80 variants across the galaxy.</p>
+        <p>The stakes are split between two pots:</p>
+        <div class="mini-grid">
+          <div class="mini"><strong>Hand Pot</strong>Won by the best hand.</div>
+          <div class="mini"><strong>Sabacc Pot</strong>Only won with a Pure Sabacc (exactly 23 or −23) or an Idiot's Array.</div>
+        </div>
+        <p>The other signature of Sabacc is the <strong>Sabacc Shift</strong>: a roll of the dice that can scramble everyone's hand at random.</p>
+      </section>
+
+      <section>
+        <h2>The deck</h2>
+        <p>The 76-card deck has four main suits of 14 cards, plus a special suit of 16.</p>
+        <h3>Main suits</h3>
+        <ul class="chips">
+          <li>Coins</li><li>Flasks</li><li>Sabers</li><li>Staves</li>
+        </ul>
+        <p>Each main suit has:</p>
+        <ul>
+          <li><strong>Numbered cards:</strong> 1 through 11</li>
+          <li><strong>Face cards:</strong> Commander (12), Mistress (13), Master (14) and Ace (15)</li>
+        </ul>
+        <h3>The special suit</h3>
+        <p>Sixteen cards, two each of eight types, all with negative or neutral values:</p>
+        <div class="value-cards">
+          <div class="vcard"><b>0</b><span>The Idiot</span></div>
+          <div class="vcard"><b>−2</b><span>The Queen of Air &amp; Darkness</span></div>
+          <div class="vcard"><b>−8</b><span>Endurance</span></div>
+          <div class="vcard"><b>−11</b><span>Balance</span></div>
+          <div class="vcard"><b>−13</b><span>Demise</span></div>
+          <div class="vcard"><b>−14</b><span>Moderation</span></div>
+          <div class="vcard"><b>−15</b><span>The Evil One</span></div>
+          <div class="vcard"><b>−17</b><span>The Star</span></div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Dice &amp; the Stasis Field</h2>
+        <div class="mini-grid">
+          <div class="mini"><strong>Sabacc dice</strong>Two six-sided dice, rolled each round. If they match, a Sabacc Shift happens.</div>
+          <div class="mini"><strong>Stasis Field</strong>Protects the cards you place in it from a Sabacc Shift. On your turn, before a Shift, you can add or remove one card.</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Gameplay</h2>
+        <p>Players compete over successive <strong>hands</strong>. Each hand opens with an ante and a deal, then plays through <strong>rounds</strong> until someone <strong>Calls Alderaan</strong>. At least two rounds must be played before anyone can call. Once a player calls, hands are revealed to decide the winner.</p>
+        <h3>Starting a hand</h3>
+        <ol class="steps">
+          <li><strong>Starting player</strong>The starting player rotates clockwise.</li>
+          <li><strong>Ante</strong>Each player antes into both the Hand Pot and the Sabacc Pot.</li>
+          <li><strong>Deal</strong>Each player is dealt two cards face down.</li>
+        </ol>
+        <h3>Each round</h3>
+        <ol class="steps">
+          <li><strong>Betting phase</strong>Bet on the strength of your hand: check, bet, call, raise or fold.</li>
+          <li><strong>Trade phase</strong>Choose one:
+            <ul>
+              <li><strong>Gain:</strong> draw the top card of the draw pile.</li>
+              <li><strong>Change:</strong> discard a card from your hand, then draw the top card of the draw pile.</li>
+              <li><strong>Stand:</strong> take no action.</li>
+            </ul>
+            <p>At any time during your turn, you may also:</p>
+            <ul>
+              <li><strong>Play to the Stasis Field:</strong> add or remove one card.</li>
+              <li><strong>Call:</strong> declare the end of the hand. The remaining players each get one more chance to improve their hand before the round ends.</li>
+            </ul>
+            <div class="callout">If you Call and <strong>don't win the hand, you bomb out.</strong></div>
+          </li>
+          <li><strong>Dice phase</strong>The dealer rolls the dice. If they match, a <em>Sabacc Shift</em> happens: everyone discards their hand (except cards in the Stasis Field) and draws new cards.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Winning the hand</h2>
+        <p>After a player calls and the final round finishes, everyone reveals. Hands rank from best to worst:</p>
+        <ol class="hands">
+          <li class="top"><div><span class="h-name">Idiot's Array</span><span class="h-desc">The Idiot (0), a 2 and a 3, a literal "23". Beats Pure Sabacc and wins the Sabacc Pot.</span></div><span class="h-ex">0 · 2 · 3</span></li>
+          <li><div><span class="h-name">Pure Sabacc</span><span class="h-desc">Exactly 23 or −23. Wins both pots. Negative beats positive.</span></div><span class="h-ex">−2 −8 −13</span></li>
+          <li><div><span class="h-name">Fairy Empress</span><span class="h-desc">Two Queens (−2, −2), a literal "−22". Beats any 22 or −22 and lower, but only wins the Hand Pot.</span></div><span class="h-ex">−2 · −2</span></li>
+          <li><div><span class="h-name">Nulrhek</span><span class="h-desc">If no one has a hand above, the closest to 23 or −23 without going over wins the Hand Pot. Negative beats positive.</span></div><span class="h-ex">closest to ±23</span></li>
+        </ol>
+        <div class="mini-grid">
+          <div class="mini"><strong>22 beats 21</strong>Closer to 23 wins.</div>
+          <div class="mini"><strong>−20 beats 20</strong>Same distance: negative wins.</div>
+          <div class="mini"><strong>−10 beats 9</strong>−10 is 13 away from −23, and 9 is 14 away from 23.</div>
+        </div>
+
+        <h3>Bombing out</h3>
+        <p>A hand over 23, under −23, or exactly 0 <strong>bombs out</strong> and is disqualified. Players who bomb out pay a penalty into the Sabacc Pot.</p>
+        <h3>Ties</h3>
+        <p>Tied players go to <strong>Sudden Demise</strong>: each draws one more card to add to their hand, and that decides the winner.</p>
+        <h3>Conceded hands</h3>
+        <p>If everyone else folds before the reveal, the last player takes the Hand Pot no matter what they're holding, but they <strong>can't</strong> win the Sabacc Pot, even with a Pure Sabacc or an Idiot's Array.</p>
+      </section>
+
+      <section>
+        <h2>Winning the game</h2>
+        <p>Play for an agreed number of rounds, or until only one player has credits left. The player with the most credits at the end wins.</p>
+      </section>
+
+      <p class="source">Rules from the <a href="https://www.gamesofthegalaxy.com/classic" target="_blank" rel="noopener">Games of the Galaxy Holodex</a>. Original designers: L. Neil Smith (<em>Lando Calrissian Adventures</em>); Michael Stern, Douglas Kaufman and Greg Gorden; Disney/Lucasfilm Ltd.</p>
+
+      <div class="more-rules">
+        <h2>More rules</h2>
+        <ul class="chips">
+          <li><a href="corellian-spike.html">Corellian Spike</a></li>
+          <li><a href="coruscant-shift.html">Coruscant Shift</a></li>
+          <li><a href="kessel.html">Kessel</a></li>
+          <li><a href="hintaro.html">Hintaro</a></li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Kyber Cantina · Cypress, TX · Official affiliate of Sabacc for Charity</p>
+    <p class="fine">A fan-run community. Not affiliated with or endorsed by Lucasfilm Ltd. or The Walt Disney Company.</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

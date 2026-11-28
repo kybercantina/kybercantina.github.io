@@ -348,9 +348,9 @@ main:has(.rules-hero) { overflow-x: clip; }
 .rules strong { color: var(--text); font-weight: 600; }
 .rules em { color: var(--lime); font-style: normal; }
 .rules a:not(.btn) { color: var(--cyan); }
-.rules ul { list-style: none; display: grid; gap: .6rem; margin-bottom: 1rem; }
-.rules ul > li { position: relative; padding-left: 1.4rem; color: var(--muted); }
-.rules ul > li::before {
+.rules ul:not(.chips) { list-style: none; display: grid; gap: .6rem; margin-bottom: 1rem; }
+.rules ul:not(.chips) > li { position: relative; padding-left: 1.4rem; color: var(--muted); }
+.rules ul:not(.chips) > li::before {
   content: ''; position: absolute; left: 0; top: .62em; width: 7px; height: 7px; rotate: 45deg; background: var(--cyan);
 }
 .rules ul ul { margin: .6rem 0 0; }
@@ -434,6 +434,17 @@ main:has(.rules-hero) { overflow-x: clip; }
 .cancels { display: grid; gap: .6rem; margin-bottom: 1rem; }
 .cancel { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; color: var(--muted); }
 
+/* Classic Sabacc: special suit values */
+.value-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: .75rem; margin-bottom: 1rem; }
+.vcard {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: .85rem;
+  min-height: 132px; padding: 1rem .6rem; border-radius: 12px;
+  background: linear-gradient(180deg, var(--panel-2), var(--panel)); border: 1px solid var(--line); border-top: 3px solid var(--gold);
+}
+.vcard b { display: block; font-family: var(--head); font-size: 1.9rem; line-height: 1; color: var(--gold); }
+.vcard span { display: block; font-size: .85rem; color: var(--text); line-height: 1.35; }
+.rules .chips { margin-bottom: 1rem; }
+
 /* More rules */
 .more-rules { margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid var(--line); text-align: center; }
 .more-rules h2 { justify-content: center; }
@@ -467,6 +478,7 @@ main:has(.rules-hero) { overflow-x: clip; }
   .steps > li::before { left: .8rem; }
   .hands > li { grid-template-columns: 1.75rem 1fr; }
   .dice-sets { grid-template-columns: 1fr; }
+  .value-cards { grid-template-columns: repeat(2, 1fr); }
   .glyphs { gap: .6rem; }
   .glyph { gap: .6rem; padding: .75rem .5rem; }
   .glyph svg { width: 48px; height: 48px; }
