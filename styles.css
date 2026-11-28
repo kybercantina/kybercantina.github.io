@@ -445,6 +445,17 @@ main:has(.rules-hero) { overflow-x: clip; }
 .vcard span { display: block; font-size: .85rem; color: var(--text); line-height: 1.35; }
 .rules .chips { margin-bottom: 1rem; }
 
+/* Pazaak: main deck values and side deck colors */
+.pz-main { grid-template-columns: repeat(10, 1fr); gap: .5rem; }
+.pz-main .vcard { min-height: 70px; padding: .6rem .3rem; border-top-color: var(--green); }
+.pz-main .vcard b { font-size: 1.5rem; color: var(--green); }
+.pz-side { grid-template-columns: repeat(3, 1fr); }
+.pz-gold { grid-template-columns: repeat(2, 1fr); }
+.pz-plus { border-top-color: var(--cyan); }
+.pz-minus { border-top-color: #e5484d; }
+.pz-switch { border-top-color: transparent; background: linear-gradient(90deg, #e5484d 50%, var(--cyan) 50%) top / 100% 3px no-repeat border-box, var(--panel); }
+.pz-special { border-top-color: var(--gold); }
+
 /* More rules */
 .more-rules { margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid var(--line); text-align: center; }
 .more-rules h2 { justify-content: center; }
@@ -479,6 +490,8 @@ main:has(.rules-hero) { overflow-x: clip; }
   .hands > li { grid-template-columns: 1.75rem 1fr; }
   .dice-sets { grid-template-columns: 1fr; }
   .value-cards { grid-template-columns: repeat(2, 1fr); }
+  .pz-main { grid-template-columns: repeat(5, 1fr); }
+  .pz-side, .pz-gold { grid-template-columns: 1fr; }
   .glyphs { gap: .6rem; }
   .glyph { gap: .6rem; padding: .75rem .5rem; }
   .glyph svg { width: 48px; height: 48px; }
