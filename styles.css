@@ -179,6 +179,20 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.15; letter-spacing: .0
 .chips-alt a:hover, .chips-alt a:focus-visible { background: var(--green); }
 .chips-hint { margin-top: 1.25rem; font-size: .9rem; color: var(--muted); text-align: center; }
 
+/* Play online (Holocard Cantina app) */
+.play-online {
+  display: flex; align-items: center; gap: 2rem; margin-top: 2rem;
+  border-color: #33c3ee44; box-shadow: 0 20px 60px -30px #33c3ee55;
+}
+.play-online img { flex: none; width: 150px; height: auto; filter: drop-shadow(0 10px 24px #000a); }
+.play-online-text { min-width: 0; }
+.play-online h3 { font-size: 1.6rem; margin-bottom: .5rem; }
+.play-online-text > p:not(.eyebrow) { color: var(--muted); margin-bottom: 1.25rem; max-width: 38rem; }
+.play-online strong { color: var(--text); font-weight: 600; }
+.store-links { display: flex; flex-wrap: wrap; gap: .75rem; }
+.store-links .btn { display: inline-flex; align-items: center; gap: .5rem; }
+.store-links svg { width: 18px; height: 18px; }
+
 /* Charity */
 .charity-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 1.5rem; align-items: stretch; }
 .charity-grid > * { min-width: 0; }
@@ -309,6 +323,15 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.15; letter-spacing: .0
 }
 .socials a:hover { border-color: var(--cyan); color: var(--cyan); transform: translateY(-2px); }
 .socials svg { width: 22px; height: 22px; }
+
+/* Links to partner sites inside text */
+a.ext { color: var(--cyan); text-decoration: underline; text-decoration-color: #33c3ee66; text-underline-offset: 3px; transition: color .15s, text-decoration-color .15s; }
+a.ext:hover { text-decoration-color: currentColor; }
+strong a.ext { color: inherit; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); }
+strong a.ext:hover { color: var(--cyan); }
+.footer a.ext { color: var(--text); }
+.footer a.ext:hover { color: var(--cyan); }
+.footer .friends { margin-top: .4rem; }
 
 /* Footer */
 .footer { text-align: center; padding: 2.5rem 1.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
@@ -476,6 +499,10 @@ main:has(.rules-hero) { overflow-x: clip; }
   .nav-links .btn { margin-top: 1rem; }
   .about-grid, .games-grid, .schedule, .contact-grid, .charity-grid { grid-template-columns: 1fr; }
   .crew-grid { grid-template-columns: 1fr; }
+  .play-online { flex-direction: column; text-align: center; gap: 1.25rem; }
+  .play-online img { width: 130px; }
+  .play-online-text > p:not(.eyebrow) { margin-left: auto; margin-right: auto; }
+  .store-links { justify-content: center; }
 }
 .schedule > *, .about-grid > *, .games-grid > *, .contact-grid > * { min-width: 0; }
 @media (max-width: 480px) {
