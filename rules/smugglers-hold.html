@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smuggler's Hold Rules · Kyber Cantina</title>
+  <meta name="description" content="How to play Smuggler's Hold, the Sabacc cribbage game from the 4.5 Cantina: setup, the Skirmish and Spoils phases, scoring and racing to 121.">
+  <link rel="icon" href="../assets/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="../" class="nav-brand">
+      <img src="../assets/logo.webp" alt="" width="40" height="33">
+      <span>Kyber Cantina</span>
+    </a>
+    <div class="nav-actions">
+      <a href="../#games" class="nav-games">All games</a>
+      <a href="https://discord.gg/famFq7KVR5" class="btn btn-small" target="_blank" rel="noopener">Join Discord</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="rules-hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <a href="../#games" class="crumb">← Back to games</a>
+      <p class="eyebrow">Card game rules · a Sabacc cribbage variant</p>
+      <h1>Smuggler's <span>Hold</span></h1>
+      <p class="lede">Sabacc meets cribbage in this head-to-head race to 121, the signature game of our friends at the 4.5 Cantina.</p>
+      <ul class="rules-facts">
+        <li><strong>2</strong> players</li>
+        <li><strong>62</strong> card deck</li>
+        <li><strong>2</strong> Shift dice</li>
+        <li>Goal: <strong>121</strong> points</li>
+      </ul>
+      <div class="hero-buttons">
+        <a href="https://fourpointfivecantina.com/smugglers-hold" class="btn btn-ghost btn-download" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+          Full rules at the 4.5 Cantina
+        </a>
+        <a href="https://fourpointfivecantina.com/s/Smugglers-Hold-Secret-Map-bw-1296x1728.jpg" class="btn btn-ghost btn-download" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+          Printable scoring chart
+        </a>
+      </div>
+    </section>
+
+    <article class="rules">
+      <section>
+        <h2>What you need</h2>
+        <ul>
+          <li><strong>A 62-card Sabacc deck</strong> (Corellian Spike or Coruscant Shift):
+            <ul>
+              <li>3 suits: Coins (circles), Flasks (squares) and Sabers (triangles)</li>
+              <li>Each suit has +1 to +10 and −1 to −10</li>
+            </ul>
+          </li>
+          <li><strong>Coruscant Shift dice:</strong> a number die (0, 0, +5, −5, +10, −10) that sets the target number, and a suit die that sets the target suit.</li>
+          <li><strong>A Smuggler's Hold board</strong> for tracking score, with a Skirmish ring that runs from −15 to +15.</li>
+          <li><strong>3 game pieces.</strong> Any tokens will do.</li>
+        </ul>
+        <div class="callout"><strong>Sylops</strong> are worth zero, add 6 points whenever they're played, and count as any suit.</div>
+      </section>
+
+      <section>
+        <h2>Get the gear</h2>
+        <div class="gear-grid">
+          <div class="gear">
+            <h3>Playmat &amp; game pieces</h3>
+            <p>Smuggler's Hold playmats and game pieces are available from the 4.5 Cantina, with several playmat designs to choose from.</p>
+            <div class="gear-links">
+              <a href="https://fourpointfivecantina.com/shop" class="btn btn-small" target="_blank" rel="noopener">Shop the 4.5 Cantina</a>
+            </div>
+          </div>
+          <div class="gear">
+            <h3>Sabacc deck &amp; Shift dice</h3>
+            <p>Any 62-card Sabacc deck and Coruscant Shift dice will work. Pick them up from either shop.</p>
+            <div class="gear-links">
+              <a href="https://fourpointfivecantina.com/shop" class="btn btn-small" target="_blank" rel="noopener">4.5 Cantina</a>
+              <a href="https://hyperspaceprops.com/shop/" class="btn btn-small" target="_blank" rel="noopener">Hyperspace Props</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Goal</h2>
+        <p>Be the first player to reach <strong>121 points</strong>. Each round has two phases: the <strong>Skirmish</strong>, where you play cards one at a time to a running total, and the <strong>Spoils</strong>, where you count up the best hand you can build.</p>
+        <p>Reach 121 while your opponent is still under 90, and that's a <em>Womp Rat</em>.</p>
+      </section>
+
+      <section>
+        <h2>Setup</h2>
+        <p>Both players cut the deck. The cut <strong>closest to 0</strong> deals first. The deal alternates every round.</p>
+      </section>
+
+      <section>
+        <h2>Phase 1: Skirmish</h2>
+        <ol class="steps">
+          <li><strong>Deal</strong>Deal 6 cards to each player. Each player keeps 4 and puts the other 2 face down in the middle. Those 4 discards are <em>the Hold</em>.</li>
+          <li><strong>Flip the Path Card</strong>The dealer sets the deck face down, the opponent cuts, and the top card is flipped face up. This is the <strong>Path Card</strong>.</li>
+          <li><strong>Roll the dice</strong>The dealer rolls both dice for the target number and target suit. The non-dealer scores <strong>6 points</strong> if the Path Card is a Sylop, or <strong>3 points</strong> if it matches the number die.</li>
+          <li><strong>Play</strong>Starting with the non-dealer, players take turns laying one card at a time, adding it to the running total, until both hands are empty. Score as you go using the chart below.</li>
+          <li><strong>Say "Go"</strong>If you can't play without going past ±15, say <strong>Go</strong> and your opponent plays. If neither player can play, whoever laid the last card scores, and everyone's remaining cards go into the Hold.</li>
+          <li><strong>Claim the Hold</strong>Once all cards are played, the player with the <strong>fewest cards</strong> takes the Hold into their pool of cards for the Spoils.
+            <p>Ties go to: the face-up card closest to the dice number, then the most cards matching the dice suit, then a round of rock-paper-scissors with Coins, Flasks and Sabers.</p>
+          </li>
+        </ol>
+
+        <h3>Skirmish scoring</h3>
+        <ul class="score-list">
+          <li><span><strong>Sabacc:</strong> running total hits 0. Go again.</span><b>6</b></li>
+          <li><span><strong>Sum to the dice number.</strong> Play continues.</span><b>3</b></li>
+          <li><span><strong>Outer Rim:</strong> running total hits ±15. Capture all face-up cards, re-cut and go again.</span><b>3</b></li>
+          <li><span><strong>Run</strong> of 3, 4 or 5 numbers in a row, any sign or suit</span><b>3–5</b></li>
+          <li><span><strong>Flush</strong> of 3, 4 or 5 cards in the dice suit</span><b>3–5</b></li>
+          <li><span><strong>Triple:</strong> three of the same number and sign</span><b>3</b></li>
+          <li><span><strong>Last card</strong> played</span><b>3</b></li>
+          <li><span><strong>Last card hits the dice number</strong></span><b>6</b></li>
+          <li><span><strong>Last card hits the Outer Rim.</strong> Capture, re-cut, go again, then move to the Spoils.</span><b>6</b></li>
+          <li><span><strong>Sabacc bonus:</strong> last card brings the total to 0</span><b>9</b></li>
+          <li><span><strong>Stuck near ±15:</strong> no one can play, so the player who laid the last card scores</span><b>3</b></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Phase 2: Spoils</h2>
+        <ol class="steps">
+          <li><strong>Pick your Spoils</strong>Each player chooses 4 cards from their pool. Any cards you don't choose are out of play.</li>
+          <li><strong>Add the Path Card</strong>The face-up Path Card counts as a 5th card in both hands.</li>
+          <li><strong>The Count</strong>Whoever claimed the Hold counts first. Score in this order: Sabacc, Sylops, sum to dice, runs, triples.</li>
+          <li><strong>Next round</strong>The other player becomes the dealer, and a new round begins.</li>
+        </ol>
+
+        <h3>Spoils scoring</h3>
+        <ul class="score-list">
+          <li class="top"><span><strong>Pure Sabacc:</strong> 0 made with two Sylops</span><b>12</b></li>
+          <li><span><strong>Sabacc:</strong> 0 made with opposing pairs</span><b>6</b></li>
+          <li><span><strong>Sylop</strong> in your hand, each</span><b>+6</b></li>
+          <li><span><strong>Sum to the dice number</strong>. Sylops can help make extra sums.</span><b>3</b></li>
+          <li><span><strong>Run</strong> of 3, 4 or 5. All positive or all negative, though a Sylop can bridge the two.</span><b>3–5</b></li>
+          <li><span><strong>Dice suit</strong> match of 3 or more cards, +1 for each card past 3</span><b>3+</b></li>
+          <li><span><strong>Triple:</strong> three of the same number and sign</span><b>3</b></li>
+        </ul>
+        <div class="callout"><strong>Example count:</strong> Sabacc for 6, a Sylop for 12, the dice number for 15, another Sylop for 18, a run of 4 for 22, and three Flasks in the dice suit for 25.</div>
+      </section>
+
+      <section>
+        <h2>Optional rule: the Kessel Run</h2>
+        <p>Hit the Outer Rim with your <strong>last card</strong>, and make that last card a <strong>Sylop</strong>, for <strong>60 points</strong>. The 4.5 Cantina lists it as optional and doesn't recommend it, so agree before you play.</p>
+      </section>
+
+      <p class="source">Smuggler's Hold is the signature game of our friends at the <a href="https://fourpointfivecantina.com/smugglers-hold" target="_blank" rel="noopener">4.5 Cantina</a>. Based on their rules, version 2.9.7.</p>
+
+      <div class="more-rules">
+        <h2>More rules</h2>
+        <ul class="chips">
+          <li><a href="traditional.html">Classic</a></li>
+          <li><a href="corellian-spike.html">Corellian Spike</a></li>
+          <li><a href="coruscant-shift.html">Coruscant Shift</a></li>
+          <li><a href="kessel.html">Kessel</a></li>
+          <li><a href="hintaro.html">Hintaro</a></li>
+          <li><a href="pazaak.html">Pazaak</a></li>
+          <li><a href="rianza.html">Rianza</a></li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Kyber Cantina · Cypress, TX · Official affiliate of <a href="https://www.sabaccforcharity.com/" class="ext" target="_blank" rel="noopener">Sabacc for Charity</a></p>
+    <p class="friends">Friends of the cantina: <a href="https://outerrimsabaccleague.com/" class="ext" target="_blank" rel="noopener">Outer Rim Sabacc League</a> · <a href="https://www.sabaccforcharity.com/" class="ext" target="_blank" rel="noopener">Sabacc for Charity</a></p>
+    <p class="fine">A fan-run community. Not affiliated with or endorsed by Lucasfilm Ltd. or The Walt Disney Company.</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
