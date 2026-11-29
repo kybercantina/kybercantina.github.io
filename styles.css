@@ -468,6 +468,53 @@ main:has(.rules-hero) { overflow-x: clip; }
 .vcard span { display: block; font-size: .85rem; color: var(--text); line-height: 1.35; }
 .rules .chips { margin-bottom: 1rem; }
 
+/* Scoring charts: description on the left, points badge on the right */
+.rules ul.score-list { list-style: none; display: grid; gap: .45rem; margin-bottom: 1rem; }
+.rules ul.score-list > li {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: .75rem 1rem; border-radius: 12px; background: var(--panel); border: 1px solid var(--line);
+}
+.rules ul.score-list > li::before { display: none; }
+.rules ul.score-list > li.top { border-color: #e0e31b66; background: linear-gradient(90deg, #e0e31b14, var(--panel)); }
+.score-list span { color: var(--muted); }
+.score-list b {
+  flex: none; min-width: 3.4rem; text-align: center; padding: .25em .6em; border-radius: 999px;
+  font-family: var(--head); font-size: 1rem; color: #06070c; background: var(--gold);
+}
+.hero-buttons { display: flex; flex-wrap: wrap; gap: .75rem; }
+
+/* "Get the gear" store cards */
+.gear-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.gear {
+  display: flex; flex-direction: column; padding: 1.25rem; border-radius: var(--radius);
+  background: linear-gradient(180deg, var(--panel-2), var(--panel)); border: 1px solid var(--line); border-top: 3px solid var(--gold);
+}
+.rules .gear h3 { margin: 0 0 .4rem; color: var(--text); font-size: 1.15rem; }
+.rules .gear p { flex: 1; font-size: .95rem; }
+.gear-links { display: flex; flex-wrap: wrap; gap: .6rem; }
+
+/* Ruleset tabs (games with more than one ruleset) */
+.ruleset-tabs { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.25rem; }
+.ruleset-tabs [role="tab"] {
+  font: 600 1rem var(--head); letter-spacing: .05em; cursor: pointer;
+  padding: .6em 1.3em; border-radius: 999px;
+  color: var(--cyan); background: #33c3ee12; border: 1px solid var(--cyan);
+  transition: background .15s, color .15s, box-shadow .15s;
+}
+.ruleset-tabs [role="tab"]:hover { background: #33c3ee26; }
+.ruleset-tabs [role="tab"][aria-selected="true"] { background: var(--cyan); color: #06070c; box-shadow: 0 6px 20px #33c3ee44; }
+.ruleset-tabs [role="tab"]:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
+.ruleset {
+  margin-top: 1.5rem; padding: 1.75rem; border-radius: var(--radius);
+  background: linear-gradient(180deg, var(--panel-2), var(--panel)); border: 1px solid #33c3ee44;
+}
+.rules > section.ruleset { margin-top: 1.5rem; }
+.rules .ruleset-label {
+  font-family: var(--head); font-weight: 600; font-size: .8rem; text-transform: uppercase;
+  letter-spacing: .18em; color: var(--gold); margin-bottom: .35rem;
+}
+.ruleset h2::before { display: none; }
+
 /* Pazaak: main deck values and side deck colors */
 .pz-main { grid-template-columns: repeat(10, 1fr); gap: .5rem; }
 .pz-main .vcard { min-height: 70px; padding: .6rem .3rem; border-top-color: var(--green); }
@@ -519,6 +566,9 @@ main:has(.rules-hero) { overflow-x: clip; }
   .value-cards { grid-template-columns: repeat(2, 1fr); }
   .pz-main { grid-template-columns: repeat(5, 1fr); }
   .pz-side, .pz-gold { grid-template-columns: 1fr; }
+  .ruleset { padding: 1.25rem; }
+  .gear-grid { grid-template-columns: 1fr; }
+  .ruleset-tabs [role="tab"] { flex: 1 1 auto; font-size: .92rem; padding: .55em 1em; }
   .glyphs { gap: .6rem; }
   .glyph { gap: .6rem; padding: .75rem .5rem; }
   .glyph svg { width: 48px; height: 48px; }
