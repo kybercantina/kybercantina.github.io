@@ -114,6 +114,7 @@ def main():
         if finish is None and "DURATION" in ev:
             finish = begin + ev.decoded("DURATION")
 
+        last = None  # final day of the event, when it runs past the first day
         if isinstance(begin, dt.datetime):
             begin = to_local(begin)
             date, sort = begin.date(), begin.strftime("%H:%M")
@@ -122,7 +123,9 @@ def main():
                 finish = to_local(finish)
                 if finish > begin:
                     time += f" – {clock(finish)}"
-                    if finish.date() > date + dt.timedelta(days=1):
+                    # A game that ends before 6 AM is a late night, not a second day.
+                    last = (finish - dt.timedelta(hours=6)).date()
+                    if last > date:
                         time += f" {finish.strftime('%a, %b')} {finish.day}"
         else:
             date, time, sort = begin, "All day", "00:00"
@@ -136,6 +139,7 @@ def main():
         kind, place = classify(title, str(ev.get("LOCATION", "")).strip(), str(ev.get("DESCRIPTION", "")))
         events.append({
             "date": date.isoformat(),
+            **({"end": last.isoformat()} if last and last > date else {}),
             "time": time,
             "title": title,
             "location": place,

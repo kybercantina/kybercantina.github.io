@@ -27,6 +27,7 @@ const EVENTS = [
   },
   {
     "date": "2027-05-28",
+    "end": "2027-05-30",
     "time": "All day, through Sun, May 30",
     "title": "Comicpalooza",
     "location": "George R. Brown Convention Center",
@@ -34,6 +35,7 @@ const EVENTS = [
   },
   {
     "date": "2027-07-09",
+    "end": "2027-07-11",
     "time": "All day, through Sun, Jul 11",
     "title": "Rebel Scum Con",
     "location": "Irving Convention Center at Las Colinas",

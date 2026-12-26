@@ -22,14 +22,18 @@ const parseDate = s => { const [y, m, d] = s.split('-').map(Number); return new 
 const sameDay = (a, b) => a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate();
 
 const events = (typeof EVENTS !== 'undefined' ? EVENTS : [])
-  .map(e => ({ ...e, d: parseDate(e.date) }))
+  .map(e => ({ ...e, d: parseDate(e.date), last: parseDate(e.end || e.date) }))
   .sort((a, b) => a.d - b.d);
+
+// Multi-day events (like conventions) count on every day from first to last.
+const isOn = (e, date) => e.d <= date && date <= e.last;
 
 const today = new Date(); today.setHours(0, 0, 0, 0);
 let view = new Date(today.getFullYear(), today.getMonth(), 1);
 // If nothing is scheduled this month, open on the month of the next game.
-const next = events.find(e => e.d >= today);
-if (next && !events.some(e => e.d.getMonth() === view.getMonth() && e.d.getFullYear() === view.getFullYear())) {
+const next = events.find(e => e.last >= today);
+const monthEnd = new Date(view.getFullYear(), view.getMonth() + 1, 0);
+if (next && !events.some(e => e.d <= monthEnd && e.last >= view)) {
   view = new Date(next.d.getFullYear(), next.d.getMonth(), 1);
 }
 
@@ -53,7 +57,7 @@ function renderCalendar() {
   for (let i = 0; i < first; i++) grid.appendChild(document.createElement('div'));
   for (let day = 1; day <= days; day++) {
     const date = new Date(view.getFullYear(), view.getMonth(), day);
-    const dayEvents = events.filter(e => sameDay(e.d, date));
+    const dayEvents = events.filter(e => isOn(e, date));
     const el = document.createElement(dayEvents.length ? 'button' : 'div');
     el.className = 'cal-day';
     if (sameDay(date, today)) el.classList.add('today');
@@ -76,10 +80,10 @@ function renderCalendar() {
 function renderList() {
   let shown;
   if (selected) {
-    shown = events.filter(e => sameDay(e.d, selected));
+    shown = events.filter(e => isOn(e, selected));
     listTitle.textContent = selected.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
   } else {
-    shown = events.filter(e => e.d >= today).slice(0, 6);
+    shown = events.filter(e => e.last >= today).slice(0, 6);
     listTitle.textContent = 'Upcoming games';
   }
   list.innerHTML = '';
