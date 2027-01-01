@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schedule · Kyber Cantina</title>
+  <meta name="description" content="Upcoming Kyber Cantina game nights, tournaments and conventions around Cypress, Texas.">
+  <link rel="icon" href="assets/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <!-- Social icons, defined once and reused with <use href="#i-..."> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-discord" viewBox="0 0 24 24"><path fill="currentColor" d="M19.3 5.3A17 17 0 0 0 15 4l-.5 1a15.6 15.6 0 0 0-5 0L9 4a17 17 0 0 0-4.3 1.3C2 9.3 1.3 13.2 1.6 17a17 17 0 0 0 5.2 2.6l1.1-1.7c-.6-.2-1.2-.5-1.7-.8l.4-.3a12.2 12.2 0 0 0 10.8 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.7a17 17 0 0 0 5.2-2.6c.4-4.4-.7-8.3-2.8-11.7ZM8.5 14.7c-1 0-1.9-.9-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1Zm7 0c-1 0-1.9-.9-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8ZM10 15V9l5.2 3L10 15Z"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></g></symbol>
+    <!-- Sabacc card outline used to frame leadership photos -->
+    <clipPath id="sabacc-card" clipPathUnits="objectBoundingBox"><path d="M.254 0H.746Q.786 0 .803 .04L.983 .46Q1 .5 .983 .54L.803 .96Q.786 1 .746 1H.254Q.214 1 .197 .96L.017 .54Q0 .5 .017 .46L.197 .04Q.214 0 .254 0Z"/></clipPath>
+  </svg>
+
+  <header class="nav">
+    <a href="./" class="nav-brand">
+      <img src="assets/logo.webp" alt="" width="40" height="33">
+      <span>Kyber Cantina</span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="about.html">About</a>
+      <a href="games.html">Games</a>
+      <a href="schedule.html" aria-current="page">Schedule</a>
+      <a href="charity.html">Charity</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://discord.gg/famFq7KVR5" class="btn btn-small" target="_blank" rel="noopener">Join Discord</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="schedule" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Schedule</p>
+        <h1>When &amp; where we play</h1>
+      </div>
+      <div class="schedule">
+        <div class="calendar card">
+          <div class="cal-head">
+            <button class="cal-nav" data-dir="-1" aria-label="Previous month">‹</button>
+            <h3 class="cal-title"></h3>
+            <button class="cal-nav" data-dir="1" aria-label="Next month">›</button>
+          </div>
+          <div class="cal-grid" role="grid"></div>
+        </div>
+        <div class="upcoming">
+          <h3 class="upcoming-title">Upcoming games</h3>
+          <ul class="event-list"></ul>
+          <p class="note">Regular game nights are free. Official <a href="charity.html">Sabacc for Charity tournaments</a> require a donation to enter.</p>
+          <p class="note">Home games are held at a private residence. Ask in our <a href="https://discord.gg/famFq7KVR5" target="_blank" rel="noopener">Discord</a> for the address.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Kyber Cantina · Cypress, TX · Official affiliate of <a href="https://www.sabaccforcharity.com/" class="ext" target="_blank" rel="noopener">Sabacc for Charity</a></p>
+    <p class="friends">Friends of the cantina: <a href="https://outerrimsabaccleague.com/" class="ext" target="_blank" rel="noopener">Outer Rim Sabacc League</a> · <a href="https://www.sabaccforcharity.com/" class="ext" target="_blank" rel="noopener">Sabacc for Charity</a></p>
+    <p class="fine">A fan-run community. Not affiliated with or endorsed by Lucasfilm Ltd. or The Walt Disney Company.</p>
+  </footer>
+
+  <script src="events.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

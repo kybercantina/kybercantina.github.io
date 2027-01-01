@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About · Kyber Cantina</title>
+  <meta name="description" content="Meet the Kyber Cantina, a Sabacc group in Cypress, Texas: who we are, how we started and the crew who run it.">
+  <link rel="icon" href="assets/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <!-- Social icons, defined once and reused with <use href="#i-..."> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-discord" viewBox="0 0 24 24"><path fill="currentColor" d="M19.3 5.3A17 17 0 0 0 15 4l-.5 1a15.6 15.6 0 0 0-5 0L9 4a17 17 0 0 0-4.3 1.3C2 9.3 1.3 13.2 1.6 17a17 17 0 0 0 5.2 2.6l1.1-1.7c-.6-.2-1.2-.5-1.7-.8l.4-.3a12.2 12.2 0 0 0 10.8 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.7a17 17 0 0 0 5.2-2.6c.4-4.4-.7-8.3-2.8-11.7ZM8.5 14.7c-1 0-1.9-.9-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1Zm7 0c-1 0-1.9-.9-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8ZM10 15V9l5.2 3L10 15Z"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></g></symbol>
+    <!-- Sabacc card outline used to frame leadership photos -->
+    <clipPath id="sabacc-card" clipPathUnits="objectBoundingBox"><path d="M.254 0H.746Q.786 0 .803 .04L.983 .46Q1 .5 .983 .54L.803 .96Q.786 1 .746 1H.254Q.214 1 .197 .96L.017 .54Q0 .5 .017 .46L.197 .04Q.214 0 .254 0Z"/></clipPath>
+  </svg>
+
+  <header class="nav">
+    <a href="./" class="nav-brand">
+      <img src="assets/logo.webp" alt="" width="40" height="33">
+      <span>Kyber Cantina</span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="about.html" aria-current="page">About</a>
+      <a href="games.html">Games</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="charity.html">Charity</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://discord.gg/famFq7KVR5" class="btn btn-small" target="_blank" rel="noopener">Join Discord</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="section">
+      <div class="section-head">
+        <p class="eyebrow">About us</p>
+        <h1>Welcome to the Kyber Cantina</h1>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>The Kyber Cantina is a Sabacc group in Cypress, Texas, founded in 2023 by husband and wife Brandon and Tina.</p>
+          <p>We try to get together to play once a month, meeting at Brandon and Tina's home and at local game stores, including <strong>Odin's Place</strong> and <strong>Atomic Gaming and Comics</strong>. New players are always welcome, and we're happy to teach.</p>
+          <p>As an official affiliate of <strong><a href="https://www.sabaccforcharity.com/" class="ext" target="_blank" rel="noopener">Sabacc for Charity</a></strong>, we also travel to conventions across Texas, raising money for charity one hand at a time.</p>
+        </div>
+        <aside class="card venues">
+          <h3>Where you'll find us</h3>
+          <ul>
+            <li class="type-home"><strong>Home cantina</strong><span>Cypress, TX. Ask in Discord for the address.</span></li>
+            <li class="type-store"><strong>Odin's Place</strong><a class="addr" href="https://www.google.com/maps/search/?api=1&amp;query=Odin%27s+Place+21155A+Tomball+Pkwy+Houston+TX+77070" target="_blank" rel="noopener">21155A Tomball Pkwy<br>Houston, TX 77070</a></li>
+            <li class="type-store"><strong>Atomic Gaming and Comics</strong><a class="addr" href="https://www.google.com/maps/search/?api=1&amp;query=Atomic+Gaming+and+Comics+25430+Northwest+Fwy+Ste+A-7+Cypress+TX+77429" target="_blank" rel="noopener">25430 Northwest Fwy, Ste A-7<br>Cypress, TX 77429</a></li>
+            <li class="type-con"><strong>Conventions</strong><span>Across Texas, with Sabacc for Charity</span></li>
+          </ul>
+          <a href="schedule.html" class="btn btn-ghost btn-small">See the schedule</a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="story" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Our story</p>
+        <h2>From four players to a full cantina</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="tl-year">The spark</span>
+          <h3>One game of Sabacc</h3>
+          <p>Brandon learned about Sabacc on a visit to Galaxy's Edge and was hooked right away. Looking to learn more, he found the <a href="https://outerrimsabaccleague.com/" class="ext" target="_blank" rel="noopener">Outer Rim Sabacc League</a> on Facebook, where players were starting their own local groups, called cantinas. With Tina supporting and encouraging him, he decided to start one of his own.</p>
+        </li>
+        <li>
+          <span class="tl-year">2023</span>
+          <h3>The first table</h3>
+          <p>The Kyber Cantina started with just four players and a stack of painted poker chips standing in for credits.</p>
+        </li>
+        <li>
+          <span class="tl-year">2024</span>
+          <h3>Rebel Scum Con &amp; a growing crew</h3>
+          <p>The cantina began to grow quickly after the first Rebel Scum Con. While volunteering there with Sabacc for Charity, Brandon and Tina met Tom, and later that year Koji joined the table. Their trust and dedication created an immediate bond, and both quickly became leaders within the cantina.</p>
+        </li>
+        <li>
+          <span class="tl-year">2024</span>
+          <h3>Homemade credits</h3>
+          <p>As the tables filled up, Brandon bought a 3D printer to design and print custom credits, and later upgraded to metal credits from Hyperspace Props.</p>
+        </li>
+        <li>
+          <span class="tl-year">Late 2026</span>
+          <h3>Sabacc for Charity affiliate</h3>
+          <p>The cantina had volunteered with <a href="https://www.sabaccforcharity.com/" class="ext" target="_blank" rel="noopener">Sabacc for Charity</a> at every yearly Rebel Scum Con, and the organization took notice of how much its members loved the game and how dedicated they were to charity and to teaching Sabacc. Sabacc for Charity reached out to propose joining forces, and with Brandon, Tina, Tom and Koji leading the way, the Kyber Cantina became an official affiliate.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="crew" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Leadership</p>
+        <h2>Meet the crew</h2>
+      </div>
+      <div class="crew-grid">
+        <article class="crew card">
+          <div class="scard"><div class="face"><span>B</span><i class="band t"></i><i class="band t2"></i><i class="band b"></i><i class="band b2"></i></div></div>
+          <div class="crew-info">
+            <h3>Brandon</h3>
+            <p class="crew-alias">Castor Scotla, in-universe</p>
+            <p class="crew-role">Founder &amp; Executive Director</p>
+            <p class="crew-bio">Brandon founded the Kyber Cantina and still runs it. He's also the social media moderator for the <a href="https://outerrimsabaccleague.com/" class="ext" target="_blank" rel="noopener">Outer Rim Sabacc League</a> and a member of the Mina-Rau Network of Burgundy Squadron, a Lucasfilm-recognized costume club. When he isn't making music, he's building props for the cantina and for his costume.</p>
+          </div>
+        </article>
+        <article class="crew card">
+          <div class="scard"><div class="face"><span>T</span><i class="band t"></i><i class="band t2"></i><i class="band b"></i><i class="band b2"></i></div></div>
+          <div class="crew-info">
+            <h3>Tina</h3>
+            <p class="crew-alias">Tiki Scotla, in-universe</p>
+            <p class="crew-role">Co-Founder &amp; Co-Director</p>
+            <p class="crew-bio">Tina is the driving force behind the cantina's support for NMDP. Her mother passed away from blood cancer before she could get lifesaving treatment. Years later, through NMDP, Tina learned she was a perfect match for a blood cancer patient. She donated her stem cells and gave that patient a second chance at life. Her huge heart is the reason we play for a cause.</p>
+          </div>
+        </article>
+        <article class="crew card">
+          <div class="scard"><div class="face"><span>T</span><i class="band t"></i><i class="band t2"></i><i class="band b"></i><i class="band b2"></i></div></div>
+          <div class="crew-info">
+            <h3>Tom</h3>
+            <p class="crew-alias">Capt. Coy Nemoth, in-universe</p>
+            <p class="crew-role">Community &amp; Outreach Director</p>
+            <p class="crew-bio">Tom joined the cantina in 2024 after meeting Brandon and Tina at Rebel Scum Con, where they were volunteering for Sabacc for Charity. He travels often for work, but he makes it to every game night he can. He also helps supply the metal credits we play with, which keep our tables feeling like a real cantina.</p>
+          </div>
+        </article>
+        <article class="crew card">
+          <div class="scard"><div class="face"><span>K</span><i class="band t"></i><i class="band t2"></i><i class="band b"></i><i class="band b2"></i></div></div>
+          <div class="crew-info">
+            <h3>Koji</h3>
+            <p class="crew-alias">B'das Faxxe, in-universe</p>
+            <p class="crew-role">Digital Media Director</p>
+            <p class="crew-bio">Koji joined the cantina not long after Tom and has rarely missed a game night since. He has a great eye for photos and videos, and he's always full of ideas for our social media. He's also a member of Clan Arqet of the Mandalorian Mercs Costume Club.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Kyber Cantina · Cypress, TX · Official affiliate of <a href="https://www.sabaccforcharity.com/" class="ext" target="_blank" rel="noopener">Sabacc for Charity</a></p>
+    <p class="friends">Friends of the cantina: <a href="https://outerrimsabaccleague.com/" class="ext" target="_blank" rel="noopener">Outer Rim Sabacc League</a> · <a href="https://www.sabaccforcharity.com/" class="ext" target="_blank" rel="noopener">Sabacc for Charity</a></p>
+    <p class="fine">A fan-run community. Not affiliated with or endorsed by Lucasfilm Ltd. or The Walt Disney Company.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

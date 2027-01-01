@@ -111,31 +111,51 @@ function renderCalendar() {
   }
 }
 
+// Date block and weekday text for a card. Multi-day events show the whole range, like May 28–30.
+function eventDates(e) {
+  const month = d => d.toLocaleDateString('en-US', { month: 'short' });
+  const weekday = (d, style) => d.toLocaleDateString('en-US', { weekday: style });
+  if (sameDay(e.d, e.last)) {
+    return { block: `<span class="m">${month(e.d)}</span><span class="d">${e.d.getDate()}</span>`, days: weekday(e.d, 'long') };
+  }
+  const sameMonth = e.d.getMonth() === e.last.getMonth() && e.d.getFullYear() === e.last.getFullYear();
+  return {
+    block: sameMonth
+      ? `<span class="m">${month(e.d)}</span><span class="d">${e.d.getDate()}–${e.last.getDate()}</span>`
+      : `<span class="span">${month(e.d)} ${e.d.getDate()} –<br>${month(e.last)} ${e.last.getDate()}</span>`,
+    days: `${weekday(e.d, 'short')}–${weekday(e.last, 'short')}`,
+  };
+}
+
 function renderList() {
   let shown;
   if (selected) {
     shown = events.filter(e => isOn(e, selected));
     listTitle.textContent = selected.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
   } else {
-    shown = events.filter(e => e.last >= today).slice(0, 6);
-    listTitle.textContent = 'Upcoming games';
+    shown = events.filter(e => e.last >= today).slice(0, Number(list.dataset.limit) || 6);
+    if (listTitle) listTitle.textContent = 'Upcoming games';
   }
   list.innerHTML = '';
   if (!shown.length) {
     list.innerHTML = '<li class="empty">No games posted yet. Check the Discord for the latest.</li>';
     return;
   }
+  // Keep titles lined up when some cards have a wider date range.
+  list.classList.toggle('has-ranges', shown.some(e => !sameDay(e.d, e.last)));
   shown.forEach(e => {
+    const { block, days } = eventDates(e);
+    // The card already shows the last day, so drop it from the time.
+    const time = String(e.time ?? '').replace(/^All day, through .*/, 'All day');
     const li = document.createElement('li');
     li.className = 'event type-' + e.type;
     li.innerHTML = `
       <div class="event-date">
-        <span class="m">${e.d.toLocaleDateString('en-US', { month: 'short' })}</span>
-        <span class="d">${e.d.getDate()}</span>
+        ${block}
       </div>
       <div class="event-info">
         <h4>${esc(e.title)}${e.sample ? ' <em class="tag">Sample</em>' : ''}</h4>
-        <p>${e.d.toLocaleDateString('en-US', { weekday: 'long' })} · ${esc(e.time)}</p>
+        <p>${days} · ${esc(time)}</p>
         <p>${esc(e.location)} <span class="type">${TYPE_LABEL[e.type] || ''}</span></p>
       </div>`;
     list.appendChild(li);
@@ -149,5 +169,6 @@ document.querySelectorAll('.cal-nav').forEach(btn =>
   })
 );
 
-renderCalendar();
-renderList();
+// The schedule page has the calendar and list; the home page has only the list.
+if (grid) renderCalendar();
+if (list) renderList();
