@@ -202,6 +202,19 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.15; letter-spacing: .0
 .charity-main p { color: var(--muted); margin-bottom: 1rem; }
 .charity-main strong { color: var(--text); font-weight: 600; }
 .btn-donate { margin-top: .5rem; }
+
+/* Donation tracker (numbers come from fundraising.js) */
+.tracker { background: var(--panel-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.1rem 1.25rem; margin: 1.25rem 0; }
+.tracker[hidden] { display: none; }
+.tracker-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+.tracker .tracker-top p { margin: 0; }
+.tracker-amount { font-family: var(--head); font-weight: 700; font-size: 1.9rem; line-height: 1.2; color: var(--gold); }
+.tracker .tracker-percent { font-family: var(--head); font-weight: 600; color: var(--text); }
+.tracker-bar { position: relative; height: 16px; margin: .7rem 0 .6rem; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; }
+.tracker-fill { display: block; height: 100%; width: 0; border-radius: 999px; background: linear-gradient(90deg, var(--gold), var(--lime)); box-shadow: 0 0 14px #f4a81d66; transition: width 1s ease-out; }
+.tracker-mark { position: absolute; top: -5px; bottom: -5px; width: 3px; margin-left: -1.5px; border-radius: 2px; background: var(--cyan); box-shadow: 0 0 0 2px var(--panel-2); }
+.tracker .tracker-last, .tracker .tracker-note { margin: 0; font-size: .9rem; }
+.tracker .tracker-last::before { content: ''; display: inline-block; width: 3px; height: .85em; margin-right: .5rem; border-radius: 2px; background: var(--cyan); vertical-align: -.08em; }
 .charity-how ul { list-style: none; display: grid; gap: 1.25rem; }
 .charity-how li { padding-left: 1rem; border-left: 3px solid var(--green); }
 .charity-how li.tourney { border-left-color: var(--gold); }

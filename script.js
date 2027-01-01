@@ -14,6 +14,40 @@ links.addEventListener('click', e => {
 
 document.getElementById('year').textContent = new Date().getFullYear();
 
+// ---------- Donation tracker ----------
+// Numbers and the yearly link live in fundraising.js.
+function renderTracker(f) {
+  document.querySelectorAll('.btn-donate').forEach(a => { a.href = f.link; });
+  const box = document.getElementById('tracker');
+  if (!box || !(f.goal > 0)) return;
+  const money = n => n.toLocaleString('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
+  const part = s => box.querySelector('.tracker-' + s);
+  const percent = Math.floor(f.raised / f.goal * 100);
+  const fill = Math.min(100, f.raised / f.goal * 100);
+  const [y, m, d] = f.asOf.split('-').map(Number);
+  const asOf = new Date(y, m - 1, d).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+
+  part('amount').textContent = money(f.raised);
+  part('goal').textContent = `raised of our ${money(f.goal)} goal for ${f.year}`;
+  part('percent').textContent = percent >= 100 ? 'Goal reached!' : `${percent}%`;
+  part('fill').style.width = fill + '%';
+  part('bar').setAttribute('aria-valuenow', Math.floor(fill));
+  part('bar').setAttribute('aria-label', `${f.year} fundraising progress`);
+  part('note').textContent = (f.raised > 0 ? '' : `Be the first to donate in ${f.year}! `) + `Updated ${asOf}.`;
+
+  // Mark last year's total on the bar as a target to beat.
+  const last = f.past.find(p => p.year === f.year - 1);
+  const showLast = Boolean(last);
+  part('last').hidden = !showLast;
+  part('mark').hidden = !showLast || last.raised >= f.goal;
+  if (showLast) {
+    part('last').textContent = `${last.year} total: ${money(last.raised)}`;
+    part('mark').style.left = last.raised / f.goal * 100 + '%';
+  }
+  box.hidden = false;
+}
+if (typeof FUNDRAISING !== 'undefined') renderTracker(FUNDRAISING);
+
 // ---------- Calendar ----------
 const TYPE_LABEL = { home: 'Home game', store: 'Game store', con: 'Convention' };
 // Event text comes from Google Calendar, so escape it before putting it in the page.
