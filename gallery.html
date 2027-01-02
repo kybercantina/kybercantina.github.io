@@ -50,22 +50,74 @@
       <div class="section-head">
         <p class="eyebrow">Gallery</p>
         <h1>Scenes from the cantina</h1>
-        <p class="section-sub">Photos from our conventions and game nights will be posted here. Until then, follow us on <a href="https://www.instagram.com/kyber_cantina/" class="ext" target="_blank" rel="noopener">Instagram</a>.</p>
+        <p class="section-sub">Game nights, tournaments and the people who make them fun. Tap a photo to see it larger, and find more on our <a href="https://www.instagram.com/kyber_cantina/" class="ext" target="_blank" rel="noopener">Instagram</a>.</p>
       </div>
-      <div class="album-grid">
-        <article class="card album">
-          <div class="shots" aria-hidden="true"><span class="shot"></span><span class="shot"></span><span class="shot"></span></div>
-          <div class="soon-head"><h3>Conventions</h3><span class="soon">Coming soon</span></div>
-          <p>Our tables, tournaments and costumes on the convention floor.</p>
-        </article>
-        <article class="card album">
-          <div class="shots" aria-hidden="true"><span class="shot"></span><span class="shot"></span><span class="shot"></span></div>
-          <div class="soon-head"><h3>Game nights</h3><span class="soon">Coming soon</span></div>
-          <p>Good hands, bad bluffs and good company at our monthly games.</p>
-        </article>
-      </div>
+      <ul class="gallery">
+        <li class="g-big">
+          <a href="assets/gallery/costumed-crew.webp">
+            <img src="assets/gallery/costumed-crew-thumb.webp" alt="Eight players in Star Wars style costumes posing behind a Sabacc table, some holding credits, blasters and a lightsaber" width="1000" height="563" loading="lazy">
+            <span>In costume and ready to play</span>
+          </a>
+        </li>
+        <li class="g-tall">
+          <a href="assets/gallery/studying-the-hand.webp">
+            <img src="assets/gallery/studying-the-hand-thumb.webp" alt="A player in a quilted green jacket looks over his Sabacc cards" width="562" height="1000" loading="lazy">
+            <span>Studying the hand</span>
+          </a>
+        </li>
+        <li class="g-half">
+          <a href="assets/gallery/league-jerseys.webp">
+            <img src="assets/gallery/league-jerseys-thumb.webp" alt="Eight players in Outer Rim Sabacc League jerseys standing by a wooden fence, one holding a Darth Vader helmet" width="1000" height="563" loading="lazy">
+            <span>The cantina in our league jerseys</span>
+          </a>
+        </li>
+        <li class="g-half">
+          <a href="assets/gallery/silly-one.webp">
+            <img src="assets/gallery/silly-one-thumb.webp" alt="The same eight players pulling goofy poses" width="1000" height="563" loading="lazy">
+            <span>And the silly one</span>
+          </a>
+        </li>
+        <li class="g-half">
+          <a href="assets/gallery/tournament-top-three.webp">
+            <img src="assets/gallery/tournament-top-three-thumb.webp" alt="Three players stand beside a screen showing Sabacc for Charity tournament results" width="1000" height="563" loading="lazy">
+            <span>Our October 2026 charity tournament</span>
+          </a>
+        </li>
+        <li class="g-half">
+          <a href="assets/gallery/jerseys-indoors.webp">
+            <img src="assets/gallery/jerseys-indoors-thumb.webp" alt="Nine players in Outer Rim Sabacc League jerseys posing together indoors" width="1000" height="563" loading="lazy">
+            <span>A full crew on game day</span>
+          </a>
+        </li>
+        <li class="g-third">
+          <a href="assets/gallery/pizza-break.webp">
+            <img src="assets/gallery/pizza-break-thumb.webp" alt="Players eating pizza around an octagonal game table" width="720" height="405" loading="lazy">
+            <span>Pizza break</span>
+          </a>
+        </li>
+        <li class="g-third">
+          <a href="assets/gallery/deep-in-the-game.webp">
+            <img src="assets/gallery/deep-in-the-game-thumb.webp" alt="Six players around a table covered in credits" width="720" height="405" loading="lazy">
+            <span>Deep in the game</span>
+          </a>
+        </li>
+        <li class="g-third">
+          <a href="assets/gallery/credits-and-cards.webp">
+            <img src="assets/gallery/credits-and-cards-thumb.webp" alt="A Sabacc table seen from above with cards, dice and metal credits" width="720" height="405" loading="lazy">
+            <span>Cards, dice and plenty of credits</span>
+          </a>
+        </li>
+      </ul>
     </section>
   </main>
+
+  <dialog class="viewer" aria-label="Photo viewer">
+    <img alt="">
+    <p></p>
+    <button type="button" class="viewer-close" aria-label="Close">×</button>
+    <button type="button" class="viewer-prev" aria-label="Previous photo">‹</button>
+    <button type="button" class="viewer-next" aria-label="Next photo">›</button>
+  </dialog>
 
   <footer class="footer">
     <p>© <span id="year"></span> Kyber Cantina · Cypress, TX · Official affiliate of <a href="https://www.sabaccforcharity.com/" class="ext" target="_blank" rel="noopener">Sabacc for Charity</a></p>

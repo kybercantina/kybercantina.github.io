@@ -14,6 +14,29 @@ links.addEventListener('click', e => {
 
 document.getElementById('year').textContent = new Date().getFullYear();
 
+// ---------- Photo viewer (gallery page) ----------
+const viewer = document.querySelector('.viewer');
+if (viewer) {
+  const photos = [...document.querySelectorAll('.gallery a')];
+  let at = 0;
+  const show = i => {
+    at = (i + photos.length) % photos.length;
+    const img = viewer.querySelector('img');
+    img.src = photos[at].href;
+    img.alt = photos[at].querySelector('img').alt;
+    viewer.querySelector('p').textContent = photos[at].querySelector('span').textContent;
+  };
+  photos.forEach((a, i) => a.addEventListener('click', e => { e.preventDefault(); show(i); viewer.showModal(); }));
+  viewer.querySelector('.viewer-prev').addEventListener('click', () => show(at - 1));
+  viewer.querySelector('.viewer-next').addEventListener('click', () => show(at + 1));
+  viewer.querySelector('.viewer-close').addEventListener('click', () => viewer.close());
+  viewer.addEventListener('click', e => { if (e.target === viewer) viewer.close(); });
+  viewer.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') show(at - 1);
+    if (e.key === 'ArrowRight') show(at + 1);
+  });
+}
+
 // ---------- Donation tracker ----------
 // Numbers and the yearly link live in fundraising.js.
 function renderTracker(f) {

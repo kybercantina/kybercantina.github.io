@@ -257,19 +257,32 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.15; letter-spacing: .0
 .crew-bio { color: var(--muted); font-size: .95rem; margin-top: .75rem; }
 
 /* Gallery and blog */
-.album-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
-.album-grid > * { min-width: 0; }
-.album p { color: var(--muted); }
-.soon-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem .75rem; margin-bottom: .6rem; }
-.soon-head h3 { font-size: 1.35rem; }
+.gallery { list-style: none; display: grid; grid-template-columns: repeat(6, 1fr); gap: .9rem; }
+.gallery li { grid-column: span 3; }
+.gallery .g-big { grid-column: span 4; }
+.gallery .g-tall, .gallery .g-third { grid-column: span 2; }
+.gallery a { position: relative; display: block; height: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: var(--radius); border: 1px solid var(--line); }
+.gallery .g-tall a { aspect-ratio: auto; }
+.gallery .g-tall img { position: absolute; inset: 0; object-position: center 60%; }
+.gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
+.gallery a:hover img { transform: scale(1.04); }
+.gallery a:hover, .gallery a:focus-visible { border-color: var(--cyan); }
+.gallery span { position: absolute; left: 0; right: 0; bottom: 0; padding: 2rem 1rem .7rem; color: var(--text); font-family: var(--head); font-weight: 600; line-height: 1.25; background: linear-gradient(transparent, #06070ce6); }
+
+.viewer { margin: auto; max-width: none; max-height: none; width: 100vw; height: 100dvh; padding: 3.5rem 1rem 1rem; border: 0; background: #06070cf5; color: var(--text); }
+.viewer[open] { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .9rem; }
+.viewer::backdrop { background: #06070c; }
+.viewer img { min-height: 0; max-width: min(100%, 1400px); max-height: 100%; object-fit: contain; border-radius: 8px; }
+.viewer p { font-family: var(--head); font-weight: 600; text-align: center; }
+.viewer button { position: fixed; width: 46px; height: 46px; border-radius: 50%; font-size: 1.6rem; line-height: 1; cursor: pointer; color: var(--text); background: #0f121bdd; border: 1px solid var(--line); }
+.viewer button:hover, .viewer button:focus-visible { border-color: var(--cyan); color: var(--cyan); }
+.viewer-close { top: .6rem; right: .8rem; }
+.viewer-prev { left: .8rem; top: calc(50% - 23px); }
+.viewer-next { right: .8rem; top: calc(50% - 23px); }
 .soon {
   font: 600 .72rem var(--head); text-transform: uppercase; letter-spacing: .1em; white-space: nowrap;
   padding: .3em .8em; border-radius: 999px; color: var(--gold); border: 1px solid #f4a81d66; background: #f4a81d12;
 }
-/* Empty photo frames until there are pictures */
-.shots { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; gap: .6rem; height: 190px; margin-bottom: 1.25rem; }
-.shot { border-radius: 10px; border: 1px dashed #33c3ee55; background: radial-gradient(circle at 30% 20%, #33c3ee1f, transparent 70%), #0b0d14; }
-.shot:first-child { grid-row: span 2; }
 .empty-state { text-align: center; padding: clamp(2.5rem, 6vw, 4rem) 1.5rem; }
 .empty-state h2 { font-size: 1.6rem; margin: 1rem 0 .5rem; }
 .empty-state p { color: var(--muted); margin-bottom: 1.5rem; }
@@ -613,7 +626,7 @@ main:has(.rules-hero) { overflow-x: clip; }
   .nav-links .btn { margin-top: 1rem; }
 }
 @media (max-width: 860px) {
-  .about-grid, .games-grid, .schedule, .contact-grid, .charity-grid, .album-grid, .explore-grid { grid-template-columns: 1fr; }
+  .about-grid, .games-grid, .schedule, .contact-grid, .charity-grid, .explore-grid { grid-template-columns: 1fr; }
   .crew-grid { grid-template-columns: 1fr; }
   .play-online { flex-direction: column; text-align: center; gap: 1.25rem; }
   .play-online img { width: 130px; }
@@ -621,6 +634,10 @@ main:has(.rules-hero) { overflow-x: clip; }
   .store-links { justify-content: center; }
 }
 .schedule > *, .about-grid > *, .games-grid > *, .contact-grid > * { min-width: 0; }
+@media (max-width: 600px) {
+  .gallery li, .gallery .g-big, .gallery .g-tall, .gallery .g-third { grid-column: 1 / -1; }
+  .gallery .g-tall a { aspect-ratio: 4 / 5; }
+}
 @media (max-width: 480px) {
   .card { padding: 1.1rem; }
   .cal-grid { gap: 2px; }
